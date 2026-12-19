@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《食醫要編》（館目《食醫要論》，元政，文政七年刊，千葉大學附屬圖書館亥鼻分館，國書 300055148） / Shokui yōhen (Shokui yōron) — Food and Medicine in Edo Japan, 1824</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25423228</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「食医要論」（題簽「食醫要編」、千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055148">77937</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。逐欄本保留旁訓，閱讀本略訓點，雙行小註合讀，原有疑讀照留。○ 代表書中圈點，、代表短頓點。均照原書，不另加現代句讀。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>食醫要編</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/2"/>
+<ab xml:id="c003L01" type="column" n="L01">食醫要編叙</ab>
+<ab xml:id="c003L02" type="column" n="L02">飲食<hi rend="small">ノ</hi>之於<hi rend="small">ケル㆑</hi>人<hi rend="small">ニ</hi>也甚<hi rend="small">シ㆓</hi>於葛裘<hi rend="small">ヨリモ</hi>夏<hi rend="small">ハ</hi>葛<hi rend="small">シ㆒</hi></ab>
+<ab xml:id="c003L03" type="column" n="L03">冬<hi rend="small">ハ</hi>裘<hi rend="small">シ</hi>温涼得<hi rend="small">レハ㆑</hi>宜<hi rend="small">キヲ</hi>則少<hi rend="small">ク㆑</hi>病<hi rend="small">ヒ</hi>而身健</ab>
+<ab xml:id="c003L04" type="column" n="L04">不<hi rend="small">レハ㆑</hi>得<hi rend="small">㆑</hi>宜<hi rend="small">ヲ</hi>則寒熱爲<hi rend="small">ナス㆑</hi>祟<hi rend="small">リヲ</hi>其<hi rend="small">ノ</hi>資<hi rend="small">クル㆑</hi>外<hi rend="small">カヲ</hi>者<hi rend="small">ノ</hi></ab>
+<ab xml:id="c003L05" type="column" n="L05">尚<hi rend="small">ヲ</hi>然<hi rend="small">リ</hi>况<hi rend="small">ヤ</hi>其<hi rend="small">ノ</hi>養<hi rend="small">フ㆑</hi>内<hi rend="small">ヲ</hi>者<hi rend="small">ヲヤ</hi>乎是<hi rend="small">ノ</hi>故<hi rend="small">ニ</hi>君子<hi rend="small">ハ</hi></ab>
+<ab xml:id="c003L06" type="column" n="L06">以<hi rend="small">テ</hi>節<hi rend="small">メ㆑</hi>之<hi rend="small">ヲ</hi>而養<hi rend="small">ヒ㆓</hi>其<hi rend="small">ノ</hi>體<hi rend="small">ヲ㆒</hi>弗<hi rend="small">ハ</hi>以<hi rend="small">テ</hi>藥<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>而</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">養<hi rend="small">フ㆓</hi>其<hi rend="small">ノ</hi>性<hi rend="small">ヲ㆒</hi>夫<hi rend="small">レ</hi>味<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>天賦<hi rend="small">ノ</hi>者<hi rend="small">ノ㆒</hi>有<hi rend="small">リ㆓</hi>人爲<hi rend="small">ノ</hi></ab>
+<ab xml:id="c004R02" type="column" n="R02">者<hi rend="small">ノ㆒</hi>若<hi rend="small">キハ㆓</hi>穀菽菜果<hi rend="small">ノ</hi>是<hi rend="small">レ㆒</hi>天<hi rend="small">ノ</hi>之所<hi rend="small">ニシ㆑</hi>賦<hi rend="small">スル</hi>而</ab>
+<ab xml:id="c004R03" type="column" n="R03">自賦冲和<hi rend="small">ノ</hi>之味則<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>食<hi rend="small">ヤシナフ㆑</hi>人<hi rend="small">ヲ</hi>之功<hi rend="small">㆒</hi></ab>
+<ab xml:id="c004R04" type="column" n="R04">若<hi rend="small">キハ㆓</hi>烹飪調和<hi rend="small">ノ</hi>是<hi rend="small">レ㆒</hi>人<hi rend="small">ノ</hi>之所<hi rend="small">ニシ㆑</hi>爲<hi rend="small">ス</hi>而偏</ab>
+<ab xml:id="c004R05" type="column" n="R05">厚<hi rend="small">ノ</hi>之味則<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>致<hi rend="small">ス㆑</hi>疾<hi rend="small">ヲ</hi>之毒<hi rend="small">㆒</hi>且<hi rend="small">ツ</hi>夫<hi rend="small">レ</hi>辛<hi rend="small">ハ</hi></ab>
+<ab xml:id="c004R06" type="column" n="R06">補<hi rend="small">ヒ㆑</hi>肝<hi rend="small">ヲ</hi>鹹<hi rend="small">ハ</hi>補<hi rend="small">ヒ㆑</hi>心<hi rend="small">ヲ</hi>甘<hi rend="small">ハ</hi>補<hi rend="small">ヒ㆑</hi>腎<hi rend="small">ヲ</hi>酸<hi rend="small">ハ</hi>補<hi rend="small">ヒ㆑</hi>脾<hi rend="small">ヲ</hi>苦<hi rend="small">ハ</hi></ab>
+<ab xml:id="c004L01" type="column" n="L01">補<hi rend="small">フ㆑</hi>肺<hi rend="small">ヲ</hi>皆以<hi rend="small">テ</hi>發<hi rend="small">シ㆓</hi>腠理<hi rend="small">ヲ㆒</hi>致<hi rend="small">シ㆓</hi>津液<hi rend="small">ヲ㆒</hi>通<hi rend="small">スル㆓</hi>氣</ab>
+<ab xml:id="c004L02" type="column" n="L02">血<hi rend="small">ヲ㆒</hi>而已<hi rend="small">ミ</hi>是<hi rend="small">レ</hi>皆古人<hi rend="small">ノ</hi>之至論<hi rend="small">、</hi>也由<hi rend="small">テ</hi></ab>
+<ab xml:id="c004L03" type="column" n="L03">此<hi rend="small">ニ㆑</hi>觀<hi rend="small">レハ</hi>之天賦<hi rend="small">ノ</hi>五味能<hi rend="small">ク</hi>保<hi rend="small">ツ㆓</hi>人<hi rend="small">ノ</hi>之性</ab>
+<ab xml:id="c004L04" type="column" n="L04">命<hi rend="small">ヲ㆒</hi>可<hi rend="small">シ㆑</hi>見<hi rend="small">ツ</hi>也昧者<hi rend="small">ハ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>饑饉<hi rend="small">ノ</hi>滋味<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c004L05" type="column" n="L05">以<hi rend="small">ヲモハク㆓</hi>爲補<hi rend="small">フト㆑</hi>己<hi rend="small">レヲ㆒</hi>令<hi rend="small">ム㆘</hi>生<hi rend="small">スル㆑</hi>我<hi rend="small">ヲ</hi>者<hi rend="small">ヲシテ</hi>反<hi rend="small">テ</hi>爲<hi rend="small">サシム㆓</hi>我<hi rend="small">カ</hi>害<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c004L06" type="column" n="L06">可<hi rend="small">キ㆑</hi>不<hi rend="small">ル㆑</hi>傷哉隣峰<hi rend="small">ニ</hi>有<hi rend="small">㆑</hi>僧患<hi rend="small">テ㆑</hi>風<hi rend="small">ヲ</hi>爲<hi rend="small">ナス㆑</hi>熱<hi rend="small">ト</hi></ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">數月未<hi rend="small">タ㆑</hi>醒<hi rend="small">メ</hi>余與<hi rend="small">㆑</hi>醫議<hi rend="small">リ</hi>爲<hi rend="small"><gap reason="illegible"/></hi>且<hi rend="small">ツ</hi>止<hi rend="small">テ㆓</hi>藥</ab>
+<ab xml:id="c005R02" type="column" n="R02">餌<hi rend="small">ヲ㆒</hi>而用<hi rend="small">フ㆓</hi>食療<hi rend="small">ヲ㆒</hi>數日<hi rend="small">ニシ</hi>如<hi rend="small">シ㆑</hi>有<hi rend="small">ルカ㆑</hi>効因<hi rend="small">テ</hi>令<hi rend="small">ム㆘</hi></ab>
+<ab xml:id="c005R03" type="column" n="R03">兒童<hi rend="small">ヲシメ</hi>依<hi rend="small">テ㆓</hi>李杲<hi rend="small">カ</hi>食物本草<hi rend="small">ニ㆒</hi>采<hi rend="small">中</hi>錄<hi rend="small">セ</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c005R04" type="column" n="R04">要<hi rend="small">ヲ㆖</hi>勒<hi rend="small">シ</hi>爲<hi rend="small">ナス㆓</hi>水穀菜果味<hi rend="small">ノ</hi>五部<hi rend="small">ト㆒</hi>匪<hi rend="small">ス㆓</hi>翅<hi rend="small">タヽ</hi></ab>
+<ab xml:id="c005R05" type="column" n="R05">備<hi rend="small">フルニ㆒</hi>于一時<hi rend="small">ノ</hi>之用<hi rend="small">ニ</hi>且<hi rend="small">ツ</hi>要<hi rend="small">ス㆑</hi>使<hi rend="small">シム㆘</hi>人<hi rend="small">ヲシテ</hi>知<hi rend="small">㆓</hi>食</ab>
+<ab xml:id="c005R06" type="column" n="R06">醫<hi rend="small">ノ</hi>之道<hi rend="small">ヲ㆒</hi>也醫家者<hi rend="small">ノ</hi>曰古<hi rend="small">ヘ</hi>有<hi rend="small">リ㆓</hi>淮南</ab>
+<ab xml:id="c005L01" type="column" n="L01">王<hi rend="small">カ</hi>食經一百二十卷崔浩<hi rend="small">カ</hi>食經</ab>
+<ab xml:id="c005L02" type="column" n="L02">九卷竺喧<hi rend="small">カ</hi>食經十卷孫思邈<hi rend="small">カ</hi>千</ab>
+<ab xml:id="c005L03" type="column" n="L03">金食治三十卷昝<hi rend="small">サン</hi>殷<hi rend="small">カ</hi>食醫心鑑</ab>
+<ab xml:id="c005L04" type="column" n="L04">三卷婁居中<hi rend="small">カ</hi>食治通説一卷陳</ab>
+<ab xml:id="c005L05" type="column" n="L05">直<hi rend="small">カ</hi>奉親養老書二卷並<hi rend="small">ニ</hi>是<hi rend="small">レ㆒</hi>食醫<hi rend="small">ノ</hi></ab>
+<ab xml:id="c005L06" type="column" n="L06">之書<hi rend="small">ナリ</hi>也又有<hi rend="small">リ㆓</hi>唐<hi rend="small">ノ</hi>孟詵<hi rend="small">シンカ</hi>食療本艸</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">南唐<hi rend="small">ノ</hi>陳士良<hi rend="small">カ</hi>食性本艸元<hi rend="small">ノ</hi>吳瑞<hi rend="small">カ</hi></ab>
+<ab xml:id="c006R02" type="column" n="R02">日用本艸明<hi rend="small">ノ</hi>汪頴<hi rend="small">カ</hi>食物本艸甯</ab>
+<ab xml:id="c006R03" type="column" n="R03">原<hi rend="small">カ</hi>食鑑本艸等<hi rend="small">㆒</hi>古人於<hi rend="small">テ㆑</hi>此<hi rend="small">ニ</hi>用<hi rend="small">ル㆑</hi>心<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c006R04" type="column" n="R04">也可<hi rend="small">㆑</hi>知<hi rend="small">ヌ</hi>故<hi rend="small">ニ</hi>余備<hi rend="small">サニ</hi>擧<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>目<hi rend="small">ヲ㆒</hi>以<hi rend="small">テ</hi>示<hi rend="small">ス㆓</hi>於</ab>
+<ab xml:id="c006R05" type="column" n="R05">人<hi rend="small">ニ㆒</hi>爲耳夫<hi rend="small">レ</hi>身心<hi rend="small">ノ</hi>二病不<hi rend="small">㆓</hi>暫<hi rend="small">クモ</hi>相離<hi rend="small">レ㆒</hi></ab>
+<ab xml:id="c006R06" type="column" n="R06">身病<hi rend="small">メハ</hi>則心<hi rend="small">モ</hi>亦病<hi rend="small">ミ</hi>心病<hi rend="small">メハ</hi>則身<hi rend="small">モ</hi>亦病<hi rend="small">ム</hi></ab>
+<ab xml:id="c006L01" type="column" n="L01">我<hi rend="small">カ</hi>法<hi rend="small">ノ</hi>之中<hi rend="small">カ</hi>兼<hi rend="small">テ</hi>明<hi rend="small">スル㆓</hi>二治<hi rend="small">ヲ㆒</hi>爲<hi rend="small">メナリ㆑</hi>此<hi rend="small">カ</hi>也學<hi rend="small">フ㆓</hi></ab>
+<ab xml:id="c006L02" type="column" n="L02">佛道<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>可<hi rend="small">シヤ㆑</hi>外<hi rend="small">ワスル㆓</hi>醫道<hi rend="small">ヲ㆒</hi>哉挍閲<hi rend="small">ノ</hi>之日</ab>
+<ab xml:id="c006L03" type="column" n="L03">命<hi rend="small">ケテ</hi>爲<hi rend="small">リ㆓</hi>食醫要編<hi rend="small">ト㆒</hi>叙<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>大意<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c006L04" type="column" n="L04">寛文丙午孟秋日</ab>
+<ab xml:id="c006L05" type="column" n="L05">霞谷不可思議書</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/6"/>
+<ab xml:id="c007L01" type="entry" n="L01">食醫要編目録</ab>
+<ab xml:id="c007L02" type="entry" n="L02">水類</ab>
+<ab xml:id="c007L03" type="entry" n="L03">井水<hi rend="small">ヰノミツ</hi></ab>
+<ab xml:id="c007L04" type="entry" n="L04">寒泉水<hi rend="small">ツメタキイツミノミツ</hi></ab>
+<ab xml:id="c007L05" type="entry" n="L05">穀類</ab>
+<ab xml:id="c007L06" type="entry" n="L06">粳米<hi rend="small">ウルシ子</hi></ab>
+<ab xml:id="c007L07" type="entry" n="L07">黍米<hi rend="small">モチキビ</hi></ab>
+<ab xml:id="c007L08" type="entry" n="L08">長江水<hi rend="small">ナカキエノミツ</hi></ab>
+<ab xml:id="c007L09" type="entry" n="L09">臘雪水<hi rend="small">ヒメノユキミツ</hi></ab>
+<ab xml:id="c007L10" type="entry" n="L10">粟米<hi rend="small">アハ</hi></ab>
+<ab xml:id="c007L11" type="entry" n="L11">小麥<hi rend="small">コムキ</hi></ab>
+<ab xml:id="c007L12" type="entry" n="L12">千里水<hi rend="small">トヲキナカレノミツ</hi></ab>
+<ab xml:id="c007L13" type="entry" n="L13">糯米<hi rend="small">モチゴメ</hi></ab>
+<ab xml:id="c007L14" type="entry" n="L14">麵筋<hi rend="small">フ</hi></ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/7"/>
+<ab xml:id="c008R01" type="entry" n="R01">大麥<hi rend="small">オホムキ</hi></ab>
+<ab xml:id="c008R02" type="entry" n="R02">白豆<hi rend="small">シロマメ</hi></ab>
+<ab xml:id="c008R03" type="entry" n="R03">豇豆<hi rend="small">サヽケ</hi></ab>
+<ab xml:id="c008R04" type="entry" n="R04">豌豆<hi rend="small">エンドウ</hi></ab>
+<ab xml:id="c008R05" type="entry" n="R05">芝麻<hi rend="small">コマ</hi></ab>
+<ab xml:id="c008R06" type="entry" n="R06">蒸餅<hi rend="small">ムシモチ</hi></ab>
+<ab xml:id="c008R07" type="entry" n="R07">豆腐<hi rend="small">トウフ</hi></ab>
+<ab xml:id="c008R08" type="entry" n="R08">蕎麥<hi rend="small">ソハ</hi></ab>
+<ab xml:id="c008R09" type="entry" n="R09">赤小豆<hi rend="small">アツキ</hi></ab>
+<ab xml:id="c008R10" type="entry" n="R10">刀豆<hi rend="small">ナタマメ</hi></ab>
+<ab xml:id="c008R11" type="entry" n="R11">藊豆<hi rend="small">ヘンヅ｜ヒラマメ</hi></ab>
+<ab xml:id="c008R12" type="entry" n="R12">胡麻<hi rend="small">クロゴマ</hi></ab>
+<ab xml:id="c008R13" type="entry" n="R13">饅頭<hi rend="small">マンチウ</hi></ab>
+<ab xml:id="c008R14" type="entry" n="R14">黒豆<hi rend="small">クロマメ</hi></ab>
+<ab xml:id="c008R15" type="entry" n="R15">罌粟<hi rend="small">ケシ</hi></ab>
+<ab xml:id="c008R16" type="entry" n="R16">菉豆<hi rend="small">ブンドウ</hi></ab>
+<ab xml:id="c008R17" type="entry" n="R17">蠶豆<hi rend="small">ソラマメ</hi></ab>
+<ab xml:id="c008R18" type="entry" n="R18">糭<hi rend="small">チマキ</hi></ab>
+<ab xml:id="c008R19" type="entry" n="R19">餛飩<hi rend="small">ワンヒン</hi></ab>
+<ab xml:id="c008L01" type="entry" n="L01">菜類</ab>
+<ab xml:id="c008L02" type="entry" n="L02">蘿蔔<hi rend="small">ダイコン</hi></ab>
+<ab xml:id="c008L03" type="entry" n="L03">芥菜<hi rend="small">カラシ</hi></ab>
+<ab xml:id="c008L04" type="entry" n="L04">茄<hi rend="small">ナスヒ</hi></ab>
+<ab xml:id="c008L05" type="entry" n="L05">昆布<hi rend="small">コブ</hi></ab>
+<ab xml:id="c008L06" type="entry" n="L06">鹿角菜<hi rend="small">ヒジキ</hi></ab>
+<ab xml:id="c008L07" type="entry" n="L07">白苣<hi rend="small">チサ</hi></ab>
+<ab xml:id="c008L08" type="entry" n="L08">胡蘿蔔<hi rend="small">ニンジン</hi></ab>
+<ab xml:id="c008L09" type="entry" n="L09">莧菜<hi rend="small">ヒユ</hi></ab>
+<ab xml:id="c008L10" type="entry" n="L10">菠薐菜<hi rend="small">ハウレンサウ</hi></ab>
+<ab xml:id="c008L11" type="entry" n="L11">紫菜<hi rend="small">アマノリ</hi></ab>
+<ab xml:id="c008L12" type="entry" n="L12">水芹<hi rend="small">セリ</hi></ab>
+<ab xml:id="c008L13" type="entry" n="L13">薄<hi rend="small">スヽキ</hi></ab>
+<ab xml:id="c008L14" type="entry" n="L14">蔓菁<hi rend="small">カブラナ</hi></ab>
+<ab xml:id="c008L15" type="entry" n="L15">馬齒莧<hi rend="small">スベリヒユ</hi></ab>
+<ab xml:id="c008L16" type="entry" n="L16">薺菜<hi rend="small">ナツナ</hi></ab>
+<ab xml:id="c008L17" type="entry" n="L17">陟釐<hi rend="small">アヲノリ</hi></ab>
+<ab xml:id="c008L18" type="entry" n="L18">蕨<hi rend="small">ワラビ</hi></ab>
+<ab xml:id="c008L19" type="entry" n="L19">百合<hi rend="small">ユリ</hi></ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/8"/>
+<ab xml:id="c009R01" type="entry" n="R01">枸杞<hi rend="small">クコ</hi></ab>
+<ab xml:id="c009R02" type="entry" n="R02">苦芺<hi rend="small">アザミ</hi></ab>
+<ab xml:id="c009R03" type="entry" n="R03">蒟蒻<hi rend="small">コンニヤク</hi></ab>
+<ab xml:id="c009R04" type="entry" n="R04">蕈<hi rend="small">タケ</hi></ab>
+<ab xml:id="c009R05" type="entry" n="R05">葛根<hi rend="small">クズノ子</hi></ab>
+<ab xml:id="c009R06" type="entry" n="R06">甜瓜<hi rend="small">マクワ</hi></ab>
+<ab xml:id="c009R07" type="entry" n="R07">飢<hi rend="small">ヒサコ</hi></ab>
+<ab xml:id="c009R08" type="entry" n="R08">五加<hi rend="small">ウコキ</hi></ab>
+<ab xml:id="c009R09" type="entry" n="R09">山藥<hi rend="small">ヤマノイモ</hi></ab>
+<ab xml:id="c009R10" type="entry" n="R10">紫蘇<hi rend="small">シソ</hi></ab>
+<ab xml:id="c009R11" type="entry" n="R11">木耳<hi rend="small">キクラゲ</hi></ab>
+<ab xml:id="c009R12" type="entry" n="R12">白蘘荷<hi rend="small">ミヤウカ</hi></ab>
+<ab xml:id="c009R13" type="entry" n="R13">越瓜<hi rend="small">シロウリ</hi></ab>
+<ab xml:id="c009R14" type="entry" n="R14">生薑<hi rend="small">ハシカミ</hi></ab>
+<ab xml:id="c009R15" type="entry" n="R15">石耳<hi rend="small">イハタケ</hi></ab>
+<ab xml:id="c009R16" type="entry" n="R16">芋<hi rend="small">イモ</hi></ab>
+<ab xml:id="c009R17" type="entry" n="R17">笋<hi rend="small">タケノコ</hi></ab>
+<ab xml:id="c009R18" type="entry" n="R18">蓼<hi rend="small">タテ</hi></ab>
+<ab xml:id="c009R19" type="entry" n="R19">冬瓜<hi rend="small">カモウリ</hi></ab>
+<ab xml:id="c009R20" type="entry" n="R20">黄瓜<hi rend="small">キウリ</hi></ab>
+<ab xml:id="c009L01" type="entry" n="L01">果類</ab>
+<ab xml:id="c009L02" type="entry" n="L02">藕<hi rend="small">ハスノ子</hi></ab>
+<ab xml:id="c009L03" type="entry" n="L03">柿<hi rend="small">カキ</hi></ab>
+<ab xml:id="c009L04" type="entry" n="L04">石榴<hi rend="small">シヤクロ</hi></ab>
+<ab xml:id="c009L05" type="entry" n="L05">柑子<hi rend="small">ク子ンボ</hi></ab>
+<ab xml:id="c009L06" type="entry" n="L06">栗<hi rend="small">クリ</hi></ab>
+<ab xml:id="c009L07" type="entry" n="L07">榛子<hi rend="small">ハシバミ</hi></ab>
+<ab xml:id="c009L08" type="entry" n="L08">桃<hi rend="small">モヽ</hi></ab>
+<ab xml:id="c009L09" type="entry" n="L09">梅<hi rend="small">ムメ</hi></ab>
+<ab xml:id="c009L10" type="entry" n="L10">林檎<hi rend="small">リンゴ</hi></ab>
+<ab xml:id="c009L11" type="entry" n="L11">橘<hi rend="small">ミカン</hi></ab>
+<ab xml:id="c009L12" type="entry" n="L12">棗<hi rend="small">ナツメ</hi></ab>
+<ab xml:id="c009L13" type="entry" n="L13">木瓜<hi rend="small">ボケ</hi></ab>
+<ab xml:id="c009L14" type="entry" n="L14">梨<hi rend="small">ナシ</hi></ab>
+<ab xml:id="c009L15" type="entry" n="L15">李<hi rend="small">スモヽ</hi></ab>
+<ab xml:id="c009L16" type="entry" n="L16">杏<hi rend="small">アンズ</hi></ab>
+<ab xml:id="c009L17" type="entry" n="L17">柚<hi rend="small">ユ</hi></ab>
+<ab xml:id="c009L18" type="entry" n="L18">葡萄<hi rend="small">ブダウ</hi></ab>
+<ab xml:id="c009L19" type="entry" n="L19">覆盆子<hi rend="small">イチコ</hi></ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/9"/>
+<ab xml:id="c010R01" type="entry" n="R01">桑椹<hi rend="small">クワイチコ</hi></ab>
+<ab xml:id="c010R02" type="entry" n="R02">銀杏<hi rend="small">イチヤウ</hi></ab>
+<ab xml:id="c010R03" type="entry" n="R03">烏芋<hi rend="small">クロクハイ</hi></ab>
+<ab xml:id="c010R04" type="entry" n="R04">枳椇<hi rend="small">ケンホノナシ</hi></ab>
+<ab xml:id="c010R05" type="entry" n="R05">味類</ab>
+<ab xml:id="c010R06" type="entry" n="R06">鹽<hi rend="small">シホ</hi></ab>
+<ab xml:id="c010R07" type="entry" n="R07">蜀椒<hi rend="small">サンセウ</hi></ab>
+<ab xml:id="c010R08" type="entry" n="R08">龍眼<hi rend="small">リウカンニク</hi></ab>
+<ab xml:id="c010R09" type="entry" n="R09">楊梅<hi rend="small">ヤマモヽ</hi></ab>
+<ab xml:id="c010R10" type="entry" n="R10">茨菰<hi rend="small">シロクハイ</hi></ab>
+<ab xml:id="c010R11" type="entry" n="R11">醬<hi rend="small">ミソ</hi></ab>
+<ab xml:id="c010R12" type="entry" n="R12">番椒<hi rend="small">タカノツメ</hi></ab>
+<ab xml:id="c010R13" type="entry" n="R13">榧子<hi rend="small">カヤ</hi></ab>
+<ab xml:id="c010R14" type="entry" n="R14">胡桃<hi rend="small">クルミ</hi></ab>
+<ab xml:id="c010R15" type="entry" n="R15">枇杷<hi rend="small">ビハ</hi></ab>
+<ab xml:id="c010R16" type="entry" n="R16">胡椒<hi rend="small">コセウ</hi></ab>
+<ab xml:id="c010R17" type="entry" n="R17">酢<hi rend="small">ス</hi></ab>
+<ab xml:id="c010L01" type="entry" n="L01">豆豉<hi rend="small">ヨスナツトウ</hi></ab>
+<ab xml:id="c010L02" type="entry" n="L02">飴糖<hi rend="small">アメ</hi></ab>
+<ab xml:id="c010L03" type="entry" n="L03">蜜<hi rend="small">ミツ</hi></ab>
+<ab xml:id="c010L04" type="entry" n="L04">茶</ab>
+<ab xml:id="c010L05" type="entry" n="L05">砂糖<hi rend="small">サタウ</hi></ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/10"/>
+<ab xml:id="c011L01" type="column" n="L01">食醫要編</ab>
+<ab xml:id="c011L02" type="column" n="L02">水類</ab>
+<ab xml:id="c011L03" type="column" n="L03">井水</ab>
+<ab xml:id="c011L04" type="column" n="L04">井水<hi rend="small">ヰノミツハ</hi>新<hi rend="small">タニ</hi>汲<hi rend="small">タルヲ</hi>即<hi rend="small">チ</hi>用<hi rend="small">フ</hi>利<hi rend="small">シ㆑</hi>人<hi rend="small">ヲ</hi>療<hi rend="small">イヤス㆑</hi>病<hi rend="small">ヲ</hi>平旦第一</ab>
+<ab xml:id="c011L05" type="column" n="L05">汲<hi rend="small">ノ</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆓</hi>井華水<hi rend="small">ト㆒</hi>又與<hi rend="small">㆓</hi>諸水<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>同<hi rend="small">カラス</hi>凡<hi rend="small">ソ</hi></ab>
+<ab xml:id="c011L06" type="column" n="L06">井水有<hi rend="small">ル㆘</hi>遠<hi rend="small">ク</hi>從<hi rend="small">リ㆓</hi>地脉<hi rend="small">㆒</hi>來<hi rend="small">ル㆖</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆑</hi>上<hi rend="small">ト</hi>有<hi rend="small">ル㆘</hi>從<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c011L07" type="column" n="L07">近處<hi rend="small">ノ</hi>江河<hi rend="small">ノ</hi>中<hi rend="small">㆒</hi>滲<hi rend="small">テ</hi>來<hi rend="small">ル㆖</hi>者欠<hi rend="small">ク㆑</hi>佳<hi rend="small">ナルヲ</hi>又雨從</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">其<hi rend="small">ノ</hi>水渾濁<hi rend="small">ス</hi>須<hi rend="small">ラク㆘</hi>取<hi rend="small">テ㆓</hi>桃杏仁<hi rend="small">ヲ㆒</hi>連<hi rend="small">テ㆑</hi>汁<hi rend="small">ヲ</hi>投<hi rend="small">シ</hi>入<hi rend="small">テ</hi></ab>
+<ab xml:id="c012R02" type="column" n="R02">水中<hi rend="small">ニ㆒</hi>攪<hi rend="small">カキ</hi>勻<hi rend="small">トノフヘシ㆖</hi>少時<hi rend="small">アツテ</hi>則<hi rend="small">チ</hi>渾濁墜<hi rend="small">ツ㆓</hi>底<hi rend="small">ニ㆒</hi>矣易<hi rend="small">ニ</hi></ab>
+<ab xml:id="c012R03" type="column" n="R03">曰井泥<hi rend="small">ヒヂリニシテ</hi>不<hi rend="small">㆑</hi>食<hi rend="small">ハレ</hi>謹<hi rend="small">メ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c012R04" type="column" n="R04">長江水</ab>
+<ab xml:id="c012R05" type="column" n="R05">長江水<hi rend="small">ハ</hi>味甘美<hi rend="small">ニシ</hi>性流利<hi rend="small">、</hi>飲<hi rend="small">メハ㆑</hi>之<hi rend="small">ヲ</hi>肚<hi rend="small">ク</hi>入<hi rend="small">ル㆓</hi>肺</ab>
+<ab xml:id="c012R06" type="column" n="R06">脾<hi rend="small">ニ㆒</hi>令<hi rend="small">ム㆘</hi>人<hi rend="small">ヲシメ</hi>滑澤<hi rend="small">ニシ㆓</hi>肌膚<hi rend="small">ヲ㆒</hi>神清<hi rend="small">ク</hi>氣爽<hi rend="small">ナラ㆖</hi></ab>
+<ab xml:id="c012R07" type="column" n="R07">千里水</ab>
+<ab xml:id="c012L01" type="column" n="L01">千里水<hi rend="small">ハ</hi>即<hi rend="small">チ</hi>遠<hi rend="small">ク</hi>來<hi rend="small">ル</hi>流水<hi rend="small">ナリ</hi>也從<hi rend="small">㆓</hi>西來<hi rend="small">ル</hi>者<hi rend="small">ノ㆒</hi>謂<hi rend="small">フ㆓</hi></ab>
+<ab xml:id="c012L02" type="column" n="L02">之<hi rend="small">ヲ</hi>東流水<hi rend="small">ト㆒</hi>二水味<hi rend="small">ヒ</hi>平無<hi rend="small">シ㆑</hi>毒主<hi rend="small">ル㆓</hi>病後<hi rend="small">ノ</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03">虚弱及<hi rend="small">ヒ</hi>湯<hi rend="small">タウテキスルヲ㆑</hi>滌邪穢<hi rend="small">ヲ㆒</hi>古<hi rend="small">ニ</hi>云流水不<hi rend="small">ト㆑</hi>腐<hi rend="small">クサ</hi></ab>
+<ab xml:id="c012L04" type="column" n="L04">但<hi rend="small">シ</hi>江河<hi rend="small">ノ</hi>水善悪有<hi rend="small">㆓</hi>不<hi rend="small">ル㆑</hi>可<hi rend="small">㆑</hi>知者<hi rend="small">ノ㆒</hi>昔<hi rend="small">シ</hi>淳</ab>
+<ab xml:id="c012L05" type="column" n="L05">州<hi rend="small">ノ</hi>城中忽<hi rend="small">チ</hi>一日馬死<hi rend="small">スル</hi>數百詢<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>云<hi rend="small">ク</hi></ab>
+<ab xml:id="c012L06" type="column" n="L06">先<hi rend="small">キ</hi>數日有<hi rend="small">リ㆑</hi>雨洗<hi rend="small">ヒ㆑</hi>出<hi rend="small">ス㆓</hi>山谷<hi rend="small">ノ</hi>中<hi rend="small">ノ</hi>蛇蟲<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c012L07" type="column" n="L07">毒<hi rend="small">ヲ㆒</hi>馬飲<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>水<hi rend="small">ヲ㆒</hi>而致<hi rend="small">セリト㆑</hi>死<hi rend="small">ヲ</hi>也不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>不<hi rend="small">ル㆑</hi>知</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">寒泉水</ab>
+<ab xml:id="c013R02" type="column" n="R02">寒泉水<hi rend="small">ツメタキイツミノミツハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>消渇反胃<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c013R03" type="column" n="R03">熱淋及<hi rend="small">ヒ</hi>暑痢<hi rend="small">ヲ㆒</hi>兼<hi rend="small">テ</hi>洗<hi rend="small">フ㆓</hi>漆瘡<hi rend="small">ヲ㆒</hi>射<hi rend="small">テ㆓</hi>癰腫<hi rend="small">ヲ㆒</hi>令<hi rend="small">ム㆘</hi></ab>
+<ab xml:id="c013R04" type="column" n="R04">散<hi rend="small">セ㆖</hi>下<hi rend="small">シ㆓</hi>熱氣<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス㆓</hi>小便<hi rend="small">ヲ㆒</hi>但<hi rend="small">トモニ</hi>安<hi rend="small">ク㆑</hi>飲<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c013R05" type="column" n="R05">臘雪水</ab>
+<ab xml:id="c013R06" type="column" n="R06">臘雪水<hi rend="small">レハスノユキミツハ</hi>味甘<hi rend="small">ク</hi>大寒解<hi rend="small">ス㆓</hi>天行時疫<hi rend="small">ヲ</hi>及<hi rend="small">ヒ</hi>一</ab>
+<ab xml:id="c013R07" type="column" n="R07">切<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi>淹<hi rend="small">㆓</hi>藏<hi rend="small">メ</hi>果實<hi rend="small">ヲ㆒</hi>最<hi rend="small">モ</hi>良<hi rend="small">シ</hi></ab>
+<ab xml:id="c013L01" type="column" n="L01">右諸水日<hi rend="small">々ニ</hi>常<hi rend="small">ニ</hi>所<hi rend="small">ニシ㆑</hi>用<hi rend="small">ル</hi>人多<hi rend="small">ク</hi>忽<hi rend="small">ルカセニス㆑</hi>之<hi rend="small">ヲ</hi>殊<hi rend="small">ニ</hi></ab>
+<ab xml:id="c013L02" type="column" n="L02">不<hi rend="small">㆑</hi>知天<hi rend="small">ノ</hi>之生<hi rend="small">スル㆑</hi>人<hi rend="small">ヲ</hi>水穀以<hi rend="small">テ</hi>養<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c013L03" type="column" n="L03">曰<hi rend="small">ク</hi>水去<hi rend="small">レハ</hi>則榮散<hi rend="small">シ</hi>穀消<hi rend="small">スレハ</hi>則衛亡<hi rend="small">スト</hi>仲</ab>
+<ab xml:id="c013L04" type="column" n="L04">景<hi rend="small">カ</hi>曰水入<hi rend="small">テ㆓</hi>於經<hi rend="small">ニ㆒</hi>其<hi rend="small">ノ</hi>血乃<hi rend="small">チ</hi>成<hi rend="small">リ</hi>穀入<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c013L05" type="column" n="L05">於衛<hi rend="small">ニ㆒</hi>脉道乃行<hi rend="small">クト</hi>水<hi rend="small">ノ</hi>之於<hi rend="small">ル㆑</hi>人<hi rend="small">ニ</hi>不<hi rend="small">ヤ㆓</hi>亦<hi rend="small">タ</hi></ab>
+<ab xml:id="c013L06" type="column" n="L06">重<hi rend="small">カラ㆒</hi>乎故人<hi rend="small">ノ</hi>之形體<hi rend="small">ニ</hi>有<hi rend="small">㆓</hi>厚薄<hi rend="small">㆒</hi>年壽<hi rend="small">ニ</hi></ab>
+<ab xml:id="c013L07" type="column" n="L07">有<hi rend="small">レハ㆓</hi>長短<hi rend="small">㆒</hi>多<hi rend="small">ク</hi>由<hi rend="small">リ㆓</hi>於水土禀受滋養<hi rend="small">ノ</hi></ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">之不同<hi rend="small">ニ㆒</hi>驗<hi rend="small">ミテ㆓</hi>之<hi rend="small">ヲ</hi>南北水土<hi rend="small">ノ</hi>人物<hi rend="small">ニ㆒</hi>可</ab>
+<ab xml:id="c014R02" type="column" n="R02">見<hi rend="small">ツ㆑</hi>矣</ab>
+<ab xml:id="c014R03" type="column" n="R03">穀類</ab>
+<ab xml:id="c014R04" type="column" n="R04">粳米<hi rend="small">一ニハ名(ク㆑</hi>秔典<hi rend="small">ニ</hi>粳同<hi rend="small">シ</hi>粳<hi rend="small">ハ</hi>｜乃<hi rend="small">チ</hi>稻穀<hi rend="small">ノ</hi>之總名<hi rend="small">、</hi>也)</ab>
+<ab xml:id="c014R05" type="column" n="R05">粳米<hi rend="small">ウルコメハ</hi>味苦<hi rend="small">ク</hi>甘<hi rend="small">ク</hi>氣平微寒無<hi rend="small">シ㆑</hi>毒主<hi rend="small">ル㆘</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c014R06" type="column" n="R06">止<hi rend="small">メ㆑</hi>煩<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>止<hi rend="small">メ㆓</hi>洩痢<hi rend="small">ヲ㆒</hi>長<hi rend="small">シ㆓</hi>肌肉<hi rend="small">ヲ㆒</hi>壯<hi rend="small">ニシ㆓</hi>筋骨<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c014R07" type="column" n="R07">通<hi rend="small">シ㆓</hi>血脉<hi rend="small">ヲ㆒</hi>和<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>補益<hi rend="small">スルヲ㆗</hi>胃氣<hi rend="small">ヲ㆖</hi>其功莫<hi rend="small">シ</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01">及<hi rend="small">フモノ㆑</hi>小兒初<hi rend="small">テ</hi>生<hi rend="small">ルヽニ</hi>煮<hi rend="small">テ㆑</hi>粥<hi rend="small">ノ</hi>汁<hi rend="small">ヲ</hi>如<hi rend="small">ニシ㆑</hi>乳<hi rend="small">ノ</hi>量<hi rend="small">テ</hi>與食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c014L02" type="column" n="L02">開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi>助<hi rend="small">テ㆓</hi>穀神<hi rend="small">ヲ㆒</hi>甚<hi rend="small">タ</hi>佳<hi rend="small">シ</hi>合<hi rend="small">シ㆓</hi>芡實<hi rend="small">ヲ㆒</hi>煮<hi rend="small">テ㆑</hi>粥<hi rend="small">ニ</hi>食<hi rend="small">ヘ</hi></ab>
+<ab xml:id="c014L03" type="column" n="L03">之<hi rend="small">ヲ㆑</hi>益<hi rend="small">シ㆑</hi>精<hi rend="small">ヲ</hi>強<hi rend="small">ク㆑</hi>志<hi rend="small">ヲ</hi>耳目聰明<hi rend="small">ニ</hi>香粳尤<hi rend="small">モ</hi>勝<hi rend="small">レリ</hi></ab>
+<ab xml:id="c014L04" type="column" n="L04">新<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>乍<hi rend="small">チニ</hi>食<hi rend="small">ヘハ</hi>亦<hi rend="small">タ</hi>少<hi rend="small">シク</hi>動<hi rend="small">ス㆑</hi>風氣<hi rend="small">ヲ</hi>陳<hi rend="small">フルキ</hi>者<hi rend="small">ハ</hi>更下<hi rend="small">ス</hi></ab>
+<ab xml:id="c014L05" type="column" n="L05">氣<hi rend="small">ヲ㆑</hi>病人<hi rend="small">ニ</hi>尤<hi rend="small">モ</hi>宜<hi rend="small">シ</hi></ab>
+<ab xml:id="c014L06" type="column" n="L06">粟米</ab>
+<ab xml:id="c014L07" type="column" n="L07">粟米<hi rend="small">アワハ</hi>味<hi rend="small">シハラク</hi>鹹氣微寒無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆑</hi>養<hi rend="small">フヲ㆓</hi>腎氣<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi></ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">脾胃<hi rend="small">ノ</hi>熱<hi rend="small">ヲ㆒</hi>益<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>陳<hi rend="small">キハ</hi>者微<hi rend="small">スコシ</hi>苦<hi rend="small">ニカシ</hi>主<hi rend="small">リ㆓</hi>胃熱消</ab>
+<ab xml:id="c015R02" type="column" n="R02">渇<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>小便<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>痢<hi rend="small">ヲ</hi>壓<hi rend="small">ス㆓</hi>丹石<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi>解<hi rend="small">ス㆓</hi>小麥<hi rend="small">ノ</hi></ab>
+<ab xml:id="c015R03" type="column" n="R03">毒<hi rend="small">ヲ㆒</hi>煮<hi rend="small">レハ㆑</hi>粥<hi rend="small">ニ</hi>性煖不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>與<hi rend="small">㆑</hi>杏仁同<hi rend="small">ク</hi>食<hi rend="small">フ㆒</hi>令<hi rend="small">ム㆓</hi></ab>
+<ab xml:id="c015R04" type="column" n="R04">人<hi rend="small">ヲシテ</hi>吐泄<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c015R05" type="column" n="R05">糯米</ab>
+<ab xml:id="c015R06" type="column" n="R06">糯米<hi rend="small">モチコメハ</hi>味苦<hi rend="small">ク</hi>甘<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆑</hi>温<hi rend="small">ムルヲ㆑</hi>中<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシテ</hi>多<hi rend="small">ク</hi></ab>
+<ab xml:id="c015R07" type="column" n="R07">熱<hi rend="small">セ㆒</hi>大便堅<hi rend="small">カラ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多<hi rend="small">ク</hi>食<hi rend="small">フ㆒</hi></ab>
+<ab xml:id="c015L01" type="column" n="L01">黍米</ab>
+<ab xml:id="c015L02" type="column" n="L02">黍米<hi rend="small">モチキヒハ</hi>味甘<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>補<hi rend="small">フヲ㆑</hi>中<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>熱<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c015L03" type="column" n="L03">令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシテ</hi>煩<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c015L04" type="column" n="L04">小麥麵</ab>
+<ab xml:id="c015L05" type="column" n="L05">小麥<hi rend="small">コムキハ</hi>味甘<hi rend="small">ク</hi>微寒無<hi rend="small">㆑</hi>毒去<hi rend="small">レハ㆑</hi>皮<hi rend="small">ヲ</hi>則熱麵<hi rend="small">ハ</hi>味</ab>
+<ab xml:id="c015L06" type="column" n="L06">甘<hi rend="small">ク</hi>温補<hi rend="small">ヒ㆑</hi>虚<hi rend="small">ヲ</hi>養<hi rend="small">ヒ㆑</hi>氣<hi rend="small">ヲ</hi>實<hi rend="small">シ㆓</hi>膚體<hi rend="small">ヲ㆒</hi>厚<hi rend="small">シ㆓</hi>腸胃<hi rend="small">ヲ㆒</hi>強<hi rend="small">ク㆓</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07">氣力<hi rend="small">ヲ㆒</hi>然<hi rend="small">レトモ</hi>性擁熱<hi rend="small">ニシ</hi>小<hi rend="small">シ</hi>動<hi rend="small">ス㆓</hi>風氣<hi rend="small">ヲ㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>與</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">栗<hi rend="small">クリ㆑</hi>同<hi rend="small">シ</hi>食<hi rend="small">フ㆒</hi>唯<hi rend="small">タ</hi>蘿蔔<hi rend="small">タイコン</hi>能<hi rend="small">ク</hi>解<hi rend="small">ス㆓</hi>麵<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016R02" type="column" n="R02">麵筋</ab>
+<ab xml:id="c016R03" type="column" n="R03">麵筋<hi rend="small">フハ</hi>以<hi rend="small">テ㆑</hi>麥<hi rend="small">ムキヲ</hi>洗<hi rend="small">ヒ</hi>去<hi rend="small">テ㆓</hi>皮<hi rend="small">ヲ㆒</hi>爲<hi rend="small">トス㆑</hi>之<hi rend="small">ヲ</hi>性與<hi rend="small">㆑</hi>麵不<hi rend="small">㆓</hi>相</ab>
+<ab xml:id="c016R04" type="column" n="R04">類<hi rend="small">セ㆒</hi>且<hi rend="small">ツ</hi>難<hi rend="small">シ㆑</hi>化<hi rend="small">シ</hi>丹溪<hi rend="small">カ</hi>曰麵<hi rend="small">ハ</hi>熱<hi rend="small">ナリ</hi>而麩<hi rend="small">ハ</hi>涼<hi rend="small">シ</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">大麥<hi rend="small">麥蘖○古<hi rend="small">ニ</hi>時<hi rend="small">ハ</hi>止<hi rend="small">タ</hi>有<hi rend="small">㆓</hi>｜此<hi rend="small">ノ</hi>麥<hi rend="small">㆒</hi>所謂來<hi rend="small">ライ</hi>牟<hi rend="small">ハク</hi>也</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">大麥<hi rend="small">オホムキハ</hi>味鹹<hi rend="small">ク</hi>甘<hi rend="small">ク</hi>温微寒無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>消渇<hi rend="small">ヲ㆒</hi>除<hi rend="small">キ</hi></ab>
+<ab xml:id="c016R07" type="column" n="R07">熱<hi rend="small">ヲ㆑</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>調<hi rend="small">フ㆑</hi>中<hi rend="small">ヲ</hi>又云令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>多<hi rend="small">ク</hi>熱<hi rend="small">セ㆒</hi>爲<hi rend="small">タリ㆓</hi>五</ab>
+<ab xml:id="c016L01" type="column" n="L01">穀<hi rend="small">ノ</hi>長<hi rend="small">㆒</hi>平<hi rend="small">ニシ㆑</hi>胃<hi rend="small">ヲ</hi>消<hi rend="small">シ㆑</hi>食<hi rend="small">ヲ</hi>療<hi rend="small">ス㆑</hi>脹<hi rend="small">ヲ</hi>暴<hi rend="small">ニ</hi>食<hi rend="small">ヘハ</hi>亦<hi rend="small">タ</hi>似<hi rend="small">タリ㆓</hi>脚</ab>
+<ab xml:id="c016L02" type="column" n="L02">軟<hi rend="small">ナルニ㆒</hi>以<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>下<hi rend="small">スヲ㆒</hi>氣<hi rend="small">ヲ</hi>也久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>頭髪不</ab>
+<ab xml:id="c016L03" type="column" n="L03">白<hi rend="small">カラ㆑</hi></ab>
+<ab xml:id="c016L04" type="column" n="L04">蕎麥</ab>
+<ab xml:id="c016L05" type="column" n="L05">蕎麥<hi rend="small">ソバハ</hi>味甘<hi rend="small">ク</hi>平寒無<hi rend="small">㆑</hi>毒實<hi rend="small">シ㆓</hi>腸胃<hi rend="small">ヲ㆒</hi>益<hi rend="small">ス㆓</hi>氣力<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016L06" type="column" n="L06">久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>動<hi rend="small">シ㆑</hi>風<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>頭眩<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c016L07" type="column" n="L07">黒豆</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">黒大豆<hi rend="small">クロマメハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒炒<hi rend="small">イリテ</hi>食<hi rend="small">ヘハ</hi>去<hi rend="small">リ㆓</hi>水腫<hi rend="small">ヲ㆒</hi>消<hi rend="small">シ</hi></ab>
+<ab xml:id="c017R02" type="column" n="R02">穀<hi rend="small">ヲ㆑</hi>止<hi rend="small">ヤメ㆓</hi>膝痛腹脹<hi rend="small">ヲ㆒</hi>除<hi rend="small">ク㆓</hi>淫痺<hi rend="small">ヲ㆒</hi>一種小黒</ab>
+<ab xml:id="c017R03" type="column" n="R03">豆上豆<hi rend="small">ヨリ</hi>最<hi rend="small">モ</hi>佳<hi rend="small">シ</hi>陶節菴以<hi rend="small">テ㆓</hi>黒豆<hi rend="small">ヲ㆒</hi>入<hi rend="small">テ㆑</hi>鹽<hi rend="small">ヲ</hi>煮熟<hi rend="small">シ</hi></ab>
+<ab xml:id="c017R04" type="column" n="R04">時<hi rend="small">ニ</hi>常食<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>謂<hi rend="small">フ㆓</hi>能<hi rend="small">ク</hi>補<hi rend="small">フト㆑</hi>腎<hi rend="small">ヲ㆒</hi>蓋<hi rend="small">シ</hi>豆<hi rend="small">ノ</hi>味<hi rend="small">ハ</hi>鹹<hi rend="small">ク</hi>腎<hi rend="small">ノ</hi></ab>
+<ab xml:id="c017R05" type="column" n="R05">之穀又形<hi rend="small">チ</hi>類<hi rend="small">シ㆑</hi>腎<hi rend="small">ニ</hi>黒色屬<hi rend="small">スル㆓</hi>水<hi rend="small">ニ㆒</hi>也</ab>
+<ab xml:id="c017R06" type="column" n="R06">白豆</ab>
+<ab xml:id="c017R07" type="column" n="R07">白豆<hi rend="small">シロキマメ</hi>平無<hi rend="small">シ㆑</hi>毒補<hi rend="small">ヒ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>煖<hi rend="small">メ㆓</hi>腸胃<hi rend="small">ヲ㆒</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>和<hi rend="small">シ</hi></ab>
+<ab xml:id="c017L01" type="column" n="L01">中<hi rend="small">ヲ㆑</hi>調<hi rend="small">ヘ㆓</hi>經脉<hi rend="small">ヲ㆒</hi>殺<hi rend="small">ス㆓</hi>鬼氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">赤小豆</ab>
+<ab xml:id="c017L03" type="column" n="L03">赤小豆<hi rend="small">アヅキハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">シ</hi>平無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>下<hi rend="small">シ㆑</hi>水<hi rend="small">ヲ</hi>排<hi rend="small">ハラヒ</hi>膿</ab>
+<ab xml:id="c017L04" type="column" n="L04">血<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi>熱腫<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>瀉痢<hi rend="small">ヲ</hi>通<hi rend="small">シ㆓</hi>小便<hi rend="small">ヲ㆒</hi>消<hi rend="small">シ㆓</hi>脹滿<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c017L05" type="column" n="L05">除<hi rend="small">キ㆑</hi>煩渇<hi rend="small">ヲ</hi>下<hi rend="small">シ㆑</hi>乳汁<hi rend="small">ヲ</hi>解<hi rend="small">スルヲ㆓</hi>小麥<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi>久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi></ab>
+<ab xml:id="c017L06" type="column" n="L06">人<hi rend="small">ヲシ</hi>虚<hi rend="small">シ</hi>黒痩枯燥<hi rend="small">ナラ㆒</hi></ab>
+<ab xml:id="c017L07" type="column" n="L07">罌粟<hi rend="small">即<hi rend="small">チ</hi>今園圃中<hi rend="small">ウチニ</hi>｜開<hi rend="small">ク㆓</hi>五色<hi rend="small">ノ</hi>花<hi rend="small">ヲ㆒</hi>者</hi></ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">罌粟<hi rend="small">ケシハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒行<hi rend="small">ヤリ㆓</hi>風氣<hi rend="small">ヲ㆒</hi>逐<hi rend="small">ヲヒ㆑</hi>邪熱<hi rend="small">ヲ</hi>療<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c018R02" type="column" n="R02">反胃胸中<hi rend="small">ノ</hi>痰滯丹石發動<hi rend="small">シ</hi>不<hi rend="small">シテ㆑</hi>下<hi rend="small">サ㆑</hi>食<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c018R03" type="column" n="R03">不<hi rend="small">㆑</hi>宜<hi rend="small">ク㆓</hi>多食<hi rend="small">㆒</hi>又<hi rend="small">タ</hi>過度<hi rend="small">スレハ</hi>則動<hi rend="small">ス㆓</hi>膀胱<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c018R04" type="column" n="R04">豇豆</ab>
+<ab xml:id="c018R05" type="column" n="R05">豇豆<hi rend="small">サヽケハ</hi>味甘<hi rend="small">ク</hi>鹹平無<hi rend="small">㆑</hi>毒補<hi rend="small">ヒ㆑</hi>腎<hi rend="small">ヲ</hi>健<hi rend="small">ニス㆑</hi>胃<hi rend="small">ヲ</hi>與<hi rend="small">ヘテ㆓</hi>諸</ab>
+<ab xml:id="c018R06" type="column" n="R06">疾<hi rend="small">ニ㆒</hi>無<hi rend="small">シ㆑</hi>禁<hi rend="small">スル</hi>可<hi rend="small">㆓</hi>常<hi rend="small">ニ</hi>食<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>昔<hi rend="small">シ</hi>盧廉夫教<hi rend="small">ヘテ㆑</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c018R07" type="column" n="R07">補<hi rend="small">シム㆓</hi>腎氣<hi rend="small">ヲ㆒</hi>毎日空心<hi rend="small">ニ</hi>煮<hi rend="small">テ㆓</hi>豇豆<hi rend="small">ヲ㆒</hi>入<hi rend="small">テ㆓</hi>鹽少</ab>
+<ab xml:id="c018L01" type="column" n="L01">許<hi rend="small">ヲ㆒</hi>食<hi rend="small">㆑</hi>之甚<hi rend="small">タ</hi>効<hi rend="small">アリ</hi>但水腫<hi rend="small">ニハ</hi>忌<hi rend="small">㆑</hi>補<hi rend="small">フ㆑</hi>腎<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>宜</ab>
+<ab xml:id="c018L02" type="column" n="L02">食耳<hi rend="small">㆑</hi></ab>
+<ab xml:id="c018L03" type="column" n="L03">刀豆</ab>
+<ab xml:id="c018L04" type="column" n="L04">刀豆<hi rend="small">ナタマメハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">シ㆑</hi>毒主<hi rend="small">ル㆔</hi>温<hi rend="small">メ㆑</hi>中<hi rend="small">ヲ</hi>下<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>利<hi rend="small">シ㆓</hi>腸</ab>
+<ab xml:id="c018L05" type="column" n="L05">胃<hi rend="small">ヲ㆒</hi>止<hi rend="small">ムルヲ㆓</hi>呃逆<hi rend="small">ヲ㆒</hi>益<hi rend="small">シ㆑</hi>腎<hi rend="small">ヲ</hi>補<hi rend="small">フ㆑</hi>元<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c018L06" type="column" n="L06">菉豆</ab>
+<ab xml:id="c018L07" type="column" n="L07">菉豆<hi rend="small">ブンドウハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆑</hi>消渇<hi rend="small">ヲ</hi>治<hi rend="small">シ㆓</hi>丹毒<hi rend="small">ヲ㆒</hi>消<hi rend="small">㆓</hi></ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">煩熱<hi rend="small">ヲ㆒</hi>除<hi rend="small">㆓</hi>風瘡<hi rend="small">ヲ㆒</hi>和<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>行<hi rend="small">ラシ㆓</hi>經脉<hi rend="small">ヲ㆒</hi>厚<hi rend="small">シ㆓</hi>腸</ab>
+<ab xml:id="c019R02" type="column" n="R02">胃<hi rend="small">ヲ㆒</hi>補<hi rend="small">ヒ㆑</hi>中<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>解<hi rend="small">シ㆓</hi>食物諸藥毒<hi rend="small">ヲ㆒</hi>消<hi rend="small">㆑</hi>腫<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c019R03" type="column" n="R03">下<hi rend="small">タス㆑</hi>氣<hi rend="small">ヲ</hi>用<hi rend="small">テ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">ハ㆑</hi>枕<hi rend="small">ト</hi>能<hi rend="small">ク</hi>明<hi rend="small">ニシ㆑</hi>目<hi rend="small">ヲ</hi>治<hi rend="small">ス㆓</hi>頭風<hi rend="small">ヲ㆒</hi>皮<hi rend="small">ハ</hi></ab>
+<ab xml:id="c019R04" type="column" n="R04">寒肉<hi rend="small">ハ</hi>平用<hi rend="small">ヒハ㆑</hi>之勿<hi rend="small">レ㆑</hi>去<hi rend="small">㆑</hi>皮<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c019R05" type="column" n="R05">豌豆</ab>
+<ab xml:id="c019R06" type="column" n="R06">豌豆<hi rend="small"><hi rend="small">エンドウハ</hi>｜<hi rend="small">ノラマメ</hi></hi>味甘平無<hi rend="small">㆑</hi>毒調<hi rend="small">㆓</hi>順<hi rend="small">シ</hi>榮衛<hi rend="small">ヲ㆒</hi>益<hi rend="small">シ㆑</hi>中<hi rend="small">ヲ</hi>平<hi rend="small">ニス</hi></ab>
+<ab xml:id="c019R07" type="column" n="R07">氣<hi rend="small">ヲ㆑</hi>又云食<hi rend="small">ヘハ㆑</hi>之動<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c019L01" type="column" n="L01">藊豆</ab>
+<ab xml:id="c019L02" type="column" n="L02">藊豆<hi rend="small"><hi rend="small">ヘンヅハ</hi>｜<hi rend="small">ヒラマメ</hi></hi>即<hi rend="small">チ</hi>沿籬豆<hi rend="small">ナリ</hi>也味甘<hi rend="small">ク</hi>微温無<hi rend="small">シ㆑</hi>毒主<hi rend="small">ル㆔</hi></ab>
+<ab xml:id="c019L03" type="column" n="L03">和中<hi rend="small">ヲ</hi>下<hi rend="small">スヲ㆓</hi>氣<hi rend="small">ヲ㆒</hi>治<hi rend="small">ス㆓</hi>霍亂吐痢不<hi rend="small">ルヲ㆑</hi>止<hi rend="small">マ㆒</hi>殺<hi rend="small">ス㆓</hi>一</ab>
+<ab xml:id="c019L04" type="column" n="L04">切<hi rend="small">ノ</hi>草木及<hi rend="small">ヒ</hi>酒毒<hi rend="small">ヲ㆒</hi>有<hi rend="small">㆔</hi>黒白<hi rend="small">ノ</hi>二種黒<hi rend="small">キ</hi>者<hi rend="small">ハ</hi></ab>
+<ab xml:id="c019L05" type="column" n="L05">少<hi rend="small">シ</hi>冷白<hi rend="small">キ</hi>者<hi rend="small">ハ</hi>患<hi rend="small">ヒ㆓</hi>寒熱<hi rend="small">ノ</hi>病<hi rend="small">ヲ㆒</hi>及<hi rend="small">ヒ</hi>患<hi rend="small">フル㆓</hi>冷氣<hi rend="small">ヲ㆒</hi>人</ab>
+<ab xml:id="c019L06" type="column" n="L06">不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食<hi rend="small">フ</hi></ab>
+<ab xml:id="c019L07" type="column" n="L07">蠶豆</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">蠶豆<hi rend="small">ソラマメハ</hi>味<hi rend="small">ヒ</hi>甘<hi rend="small">ク</hi>温氣微辛<hi rend="small">シ</hi>主<hi rend="small">㆓</hi>快<hi rend="small">シ㆑</hi>胃利<hi rend="small">スルヲ㆓</hi>五臟<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020R02" type="column" n="R02">或<hi rend="small">ハ</hi>點<hi rend="small">シ㆑</hi>茶<hi rend="small">ニ</hi>或<hi rend="small">ハ</hi>炒<hi rend="small">テ</hi>食<hi rend="small">テ</hi>佳<hi rend="small">ナリ</hi>又有<hi rend="small">㆓</hi>筋豆蛾眉</ab>
+<ab xml:id="c020R03" type="column" n="R03">豆虎爪豆羊眼豆勞豆豇豆<hi rend="small">ノ</hi>之類<hi rend="small">㆒</hi></ab>
+<ab xml:id="c020R04" type="column" n="R04">皆可<hi rend="small">㆑</hi>點<hi rend="small">㆑</hi>茶<hi rend="small">ニ</hi></ab>
+<ab xml:id="c020R05" type="column" n="R05">芝麻　麻油</ab>
+<ab xml:id="c020R06" type="column" n="R06">芝麻<hi rend="small">ゴマハ</hi>味甘氣寒無<hi rend="small">㆑</hi>毒治<hi rend="small">シ㆓</hi>虚勞<hi rend="small">ヲ㆒</hi>滑<hi rend="small">リニシ㆑</hi>腸胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c020R07" type="column" n="R07">行<hi rend="small">ヤリ㆑</hi>風氣<hi rend="small">ヲ</hi>通<hi rend="small">シ㆓</hi>血脉<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi>頭風<hi rend="small">ヲ㆒</hi>潤<hi rend="small">ス㆓</hi>肌膚<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L01" type="column" n="L01">麻油<hi rend="small">ハ</hi>性冷常<hi rend="small">ニ</hi>用<hi rend="small">イレハ</hi>則發<hi rend="small">ス㆓</hi>冷疾<hi rend="small">ヲ㆒</hi>滑<hi rend="small">カニシ㆓</hi>骨髓<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L02" type="column" n="L02">通<hi rend="small">ス㆓</hi>大小腸<hi rend="small">ヲ㆒</hi>有<hi rend="small">ル㆓</hi>牙齒<hi rend="small">ノ</hi>疾并<hi rend="small">ニ</hi>脾胃<hi rend="small">ノ</hi>病<hi rend="small">㆒</hi>者</ab>
+<ab xml:id="c020L03" type="column" n="L03">切<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食</ab>
+<ab xml:id="c020L04" type="column" n="L04">胡麻</ab>
+<ab xml:id="c020L05" type="column" n="L05">胡麻<hi rend="small">クロゴマハ</hi>味甘<hi rend="small">ク</hi>氣平無<hi rend="small">㆑</hi>毒一<hi rend="small">ニハ</hi>名<hi rend="small">ク㆓</hi>巨勝<hi rend="small">ト㆒</hi>苗<hi rend="small">ヲ</hi>名<hi rend="small">㆓</hi></ab>
+<ab xml:id="c020L06" type="column" n="L06">青蘘<hi rend="small">シヤウジヤウト㆒ゴマノナヘ</hi>千金方<hi rend="small">ニ</hi>曰胡麻<hi rend="small">ハ</hi>主<hi rend="small">㆓</hi>傷中虚羸<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L07" type="column" n="L07">補<hi rend="small">ヒ㆓</hi>五内<hi rend="small">ヲ㆒</hi>益<hi rend="small">ス㆓</hi>氣力<hi rend="small">ヲ㆒</hi>長<hi rend="small">㆓</hi>肌肉<hi rend="small">ヲ㆒</hi>填<hi rend="small">㆓</hi>髓腦<hi rend="small">ヲ㆒</hi>堅<hi rend="small">㆓</hi></ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">筋骨<hi rend="small">ヲ㆒</hi>療<hi rend="small">㆓</hi>金瘡<hi rend="small">ヲ㆒</hi>止<hi rend="small">㆑</hi>痛<hi rend="small">ヲ</hi>及<hi rend="small">ヒ</hi>傷寒温瘧大</ab>
+<ab xml:id="c021R02" type="column" n="R02">吐下<hi rend="small">ノ</hi>後虚熱困乏久<hi rend="small">ク</hi>服<hi rend="small">スレハ</hi>輕<hi rend="small">ス㆑</hi>身<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>老</ab>
+<ab xml:id="c021R03" type="column" n="R03">聰<hi rend="small">㆓</hi>明<hi rend="small">ニシ</hi>耳目<hi rend="small">ヲ㆒</hi>耐<hi rend="small">ヘ㆓</hi>寒暑<hi rend="small">ニ㆒</hi>延<hi rend="small">㆑</hi>年<hi rend="small">ヲ</hi>作<hi rend="small">レハ㆑</hi>油<hi rend="small">ニ</hi>微寒</ab>
+<ab xml:id="c021R04" type="column" n="R04">青蘘<hi rend="small">ハ</hi>甘<hi rend="small">ク</hi>寒主<hi rend="small">㆓</hi>風寒湿痺<hi rend="small">ヲ㆒</hi>益<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>補<hi rend="small">㆓</hi>腦</ab>
+<ab xml:id="c021R05" type="column" n="R05">髓<hi rend="small">ヲ㆒</hi>堅<hi rend="small">ス㆓</hi>筋骨<hi rend="small">ヲ㆒</hi>久服<hi rend="small">スレハ</hi>聰明<hi rend="small">ニシテ</hi>増<hi rend="small">ス㆑</hi>壽<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c021R06" type="column" n="R06">糭<hi rend="small">一<hi rend="small">ハ</hi>名<hi rend="small">㆓</hi>角黍<hi rend="small">㆒</hi>｜俗作<hi rend="small">㆑</hi>粽</hi></ab>
+<ab xml:id="c021R07" type="column" n="R07">糭味甘温無<hi rend="small">㆑</hi>毒五月五日取<hi rend="small">㆓</hi>糭尖<hi rend="small">ヲ㆒</hi>和<hi rend="small">シ</hi></ab>
+<ab xml:id="c021L01" type="column" n="L01">截瘧<hi rend="small">ノ</hi>藥<hi rend="small">ニ</hi>良<hi rend="small">シ</hi></ab>
+<ab xml:id="c021L02" type="column" n="L02">蒸餅<hi rend="small">小麥麵｜脩治</hi></ab>
+<ab xml:id="c021L03" type="column" n="L03">蒸餅<hi rend="small">ムシモチハ</hi>味甘平無<hi rend="small">㆑</hi>毒消<hi rend="small">㆑</hi>食養<hi rend="small">㆓</hi>脾胃<hi rend="small">ヲ㆒</hi>温<hi rend="small">メ㆑</hi>中<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c021L04" type="column" n="L04">化<hi rend="small">シ㆑</hi>滯<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>和<hi rend="small">ケ㆑</hi>血<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>汗<hi rend="small">ヲ</hi>利<hi rend="small">㆓</hi>三焦<hi rend="small">ヲ㆒</hi>通<hi rend="small">ス㆓</hi>水</ab>
+<ab xml:id="c021L05" type="column" n="L05">道<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c021L06" type="column" n="L06">饅頭</ab>
+<ab xml:id="c021L07" type="column" n="L07">饅頭<hi rend="small">マンヂウハ</hi>味甘<hi rend="small">ク</hi>辛<hi rend="small">シ</hi>主<hi rend="small">ル㆔</hi>益<hi rend="small">シ㆓</hi>脾胃<hi rend="small">ヲ㆒</hi>和<hi rend="small">スルヲ㆓</hi>臟腑<hi rend="small">ヲ㆒</hi>燒<hi rend="small">ケハ㆑</hi>灰<hi rend="small">ニ</hi></ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">存<hi rend="small">シ㆑</hi>性<hi rend="small">ヲ</hi>消<hi rend="small">ス㆓</hi>麵積<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02">餛飩</ab>
+<ab xml:id="c022R03" type="column" n="R03">餛飩<hi rend="small">ウンドンハ</hi>味甘五月五日呑<hi rend="small">ハ㆓</hi>五枚<hi rend="small">ヲ㆒</hi>壓<hi rend="small">ス㆓</hi>鬼邪<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R04" type="column" n="R04">六月六日以<hi rend="small">㆑</hi>筍<hi rend="small">ヲ</hi>作<hi rend="small">テ㆑</hi>餡<hi rend="small">ヲ</hi>食<hi rend="small">ヘハ㆑</hi>之療<hi rend="small">ス㆓</hi>百疾<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R05" type="column" n="R05">豆腐</ab>
+<ab xml:id="c022R06" type="column" n="R06">豆腐<hi rend="small">タウフハ</hi>味<hi rend="small">ヒ</hi>甘鹹寒有<hi rend="small">㆓</hi>小毒<hi rend="small">㆒</hi>主<hi rend="small">㆓</hi>寛中益<hi rend="small">スヲ㆑</hi>氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R07" type="column" n="R07">和<hi rend="small">㆓</hi>脾胃<hi rend="small">ヲ㆒</hi>消<hi rend="small">㆓</hi>脹滿<hi rend="small">ヲ㆒</hi>下<hi rend="small">㆓</hi>大腸<hi rend="small">ノ</hi>濁氣<hi rend="small">ヲ㆒</hi>清<hi rend="small">㆑</hi>熱<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c022L01" type="column" n="L01">散<hi rend="small">ス㆑</hi>血<hi rend="small">ヲ</hi>有<hi rend="small">㆓</hi>人好<hi rend="small">テ</hi>食<hi rend="small">テ㆓</hi>豆腐<hi rend="small">ヲ㆒</hi>中<hi rend="small">シ㆑</hi>毒<hi rend="small">ニ㆒</hi>醫不<hi rend="small">㆑</hi>能</ab>
+<ab xml:id="c022L02" type="column" n="L02">治<hi rend="small">スルコト㆑</hi>作<hi rend="small">㆑</hi>腐家<hi rend="small">ノ</hi>言萊菔入<hi rend="small">レハ㆓</hi>湯中<hi rend="small">ニ㆒</hi>則腐不</ab>
+<ab xml:id="c022L03" type="column" n="L03">成<hi rend="small">㆑</hi>遂<hi rend="small">ニ</hi>以<hi rend="small">㆓</hi>萊菔湯<hi rend="small">ヲ㆒</hi>下<hi rend="small">メ㆑</hi>藥<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi>大抵暑</ab>
+<ab xml:id="c022L04" type="column" n="L04">月恐<hi rend="small">クハ</hi>有<hi rend="small">㆓</hi>人<hi rend="small">ノ</hi>汗<hi rend="small">スルコト㆒</hi>尤<hi rend="small">モ</hi>宜<hi rend="small">ク㆑</hi>愼<hi rend="small">ム㆑</hi>之凡<hi rend="small">ソ</hi>人客寓</ab>
+<ab xml:id="c022L05" type="column" n="L05">或<hi rend="small">ハ</hi>宦邸初<hi rend="small">テ</hi>到<hi rend="small">㆓</hi>地方<hi rend="small">ニ㆒</hi>水土不<hi rend="small">㆑</hi>服先<hi rend="small">ツ</hi>食<hi rend="small">㆓</hi></ab>
+<ab xml:id="c022L06" type="column" n="L06">豆腐<hi rend="small">ヲ㆒</hi>則漸々<hi rend="small">ニ</hi>調安</ab>
+<ab xml:id="c022L07" type="column" n="L07">右五穀<hi rend="small">ハ</hi>乃<hi rend="small">チ</hi>天生<hi rend="small">㆓</hi>養<hi rend="small">スル㆒</hi>人<hi rend="small">ヲ</hi>之物<hi rend="small">ナリ</hi>當<hi rend="small">ニ</hi>不</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">計<hi rend="small">㆑</hi>其<hi rend="small">ノ</hi>利<hi rend="small">ノ</hi>之厚薄<hi rend="small">ヲ</hi>惟<hi rend="small">タ</hi>取<hi rend="small">テ㆔</hi>其<hi rend="small">ノ</hi>能<hi rend="small">ク</hi>養<hi rend="small">フ㆑</hi>人<hi rend="small">㆓</hi></ab>
+<ab xml:id="c023R02" type="column" n="R02">者<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>種<hi rend="small">テ</hi>而食<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>可也</ab>
+<ab xml:id="c023R03" type="column" n="R03">菜類</ab>
+<ab xml:id="c023R04" type="column" n="R04">蘿蔔</ab>
+<ab xml:id="c023R05" type="column" n="R05">蘿蔔<hi rend="small">タイコンハ</hi>味甘<hi rend="small">ク</hi>温平<hi rend="small">ニシ</hi>無<hi rend="small">㆑</hi>毒散<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>及<hi rend="small">ヒ</hi>炮<hi rend="small">シ</hi>煮<hi rend="small">テ</hi>食<hi rend="small">ヘ</hi></ab>
+<ab xml:id="c023R06" type="column" n="R06">大<hi rend="small">ニ</hi>下<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>消<hi rend="small">シ㆑</hi>穀<hi rend="small">ヲ</hi>去<hi rend="small">リ㆓</hi>痰癖<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>關節<hi rend="small">ヲ㆒</hi>鍊<hi rend="small">リ㆓</hi>五</ab>
+<ab xml:id="c023R07" type="column" n="R07">臟<hi rend="small">ノ</hi>悪氣<hi rend="small">ヲ㆒</hi>治<hi rend="small">シ㆓</hi>麵并<hi rend="small">ニ</hi>豆腐<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>療<hi rend="small">シ</hi></ab>
+<ab xml:id="c023L01" type="column" n="L01">肺痿吐血<hi rend="small">ヲ㆓</hi>温<hi rend="small">㆑</hi>中<hi rend="small">ヲ</hi>補<hi rend="small">ヒ㆓</hi>不足<hi rend="small">ヲ㆒</hi>能<hi rend="small">ク</hi>肥<hi rend="small">㆓</hi>健<hi rend="small">ニシ</hi>人<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023L02" type="column" n="L02">令<hi rend="small">ム㆓</hi>膚肌<hi rend="small">ヲシ</hi>白細<hi rend="small">ナラ㆒</hi></ab>
+<ab xml:id="c023L03" type="column" n="L03">胡蘿蔔</ab>
+<ab xml:id="c023L04" type="column" n="L04">胡蘿蔔<hi rend="small">ニンジン</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆑</hi>氣<hi rend="small">ヲ</hi>利<hi rend="small">ス㆑</hi>腸胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c023L05" type="column" n="L05">蔓菁<hi rend="small">又<hi rend="small">ハ</hi>名<hi rend="small">㆓</hi>蕪菁<hi rend="small">ト㆒</hi>其<hi rend="small">ノ</hi>｜根<hi rend="small">ハ</hi>即<hi rend="small">チ</hi>菜菔<hi rend="small">ノ</hi>類<hi rend="small">ナリ</hi></hi></ab>
+<ab xml:id="c023L06" type="column" n="L06">蔓菁<hi rend="small">カブラナハ</hi>味温無<hi rend="small">㆑</hi>毒利<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>消<hi rend="small">シ㆑</hi>食<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>令<hi rend="small">㆓</hi></ab>
+<ab xml:id="c023L07" type="column" n="L07">人<hi rend="small">ヲ</hi>肥健<hi rend="small">ナラ㆒</hi>可<hi rend="small">㆓</hi>常<hi rend="small">ニ</hi>食<hi rend="small">フ㆒</hi>其<hi rend="small">ノ</hi>子<hi rend="small">ニハ</hi>能明<hi rend="small">ニス㆑</hi>目<hi rend="small">ヲ</hi>北方</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">種<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>甚多<hi rend="small">シ</hi>春食<hi rend="small">ヒ㆑</hi>苗<hi rend="small">ヲ</hi>夏食<hi rend="small">ヒ㆑</hi>心<hi rend="small">ヲ</hi>秋食<hi rend="small">ヒ㆑</hi>莖<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c024R02" type="column" n="R02">冬食<hi rend="small">フ㆑</hi>根<hi rend="small">ヲ</hi>菜<hi rend="small">ノ</hi>中最<hi rend="small">モ</hi>有<hi rend="small">ル㆑</hi>益於用<hi rend="small">ルニ</hi>者<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c024R03" type="column" n="R03">芥菜</ab>
+<ab xml:id="c024R04" type="column" n="R04">芥菜<hi rend="small">カラシハ</hi>味辛<hi rend="small">ク</hi>氣温<hi rend="small">ナリ</hi>無<hi rend="small">㆑</hi>毒歸<hi rend="small">ス㆑</hi>鼻<hi rend="small">ニ</hi>除<hi rend="small">キ㆓</hi>腎<hi rend="small">ノ</hi>邪<hi rend="small">ヲ㆒</hi>利<hi rend="small">㆓</hi></ab>
+<ab xml:id="c024R05" type="column" n="R05">九竅<hi rend="small">ヲ㆒</hi>明<hi rend="small">ニシ㆓</hi>耳目<hi rend="small">ヲ㆒</hi>安<hi rend="small">シ㆑</hi>中<hi rend="small">ヲ</hi>除<hi rend="small">キ㆓</hi>邪氣<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>咳嗽</ab>
+<ab xml:id="c024R06" type="column" n="R06">冷氣<hi rend="small">ヲ㆒</hi>去<hi rend="small">ル㆓</hi>頭面<hi rend="small">ノ</hi>風<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>動<hi rend="small">ス㆓</hi>風氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024R07" type="column" n="R07">莧菜</ab>
+<ab xml:id="c024L01" type="column" n="L01">莧菜<hi rend="small">ヒユハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒通<hi rend="small">ス㆓</hi>九竅<hi rend="small">ヲ㆒</hi>又云食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c024L02" type="column" n="L02">動<hi rend="small">シ㆑</hi>風<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>煩悶<hi rend="small">セ㆒</hi>冷<hi rend="small">シ㆑</hi>中<hi rend="small">ヲ</hi>損<hi rend="small">ス㆑</hi>腹<hi rend="small">ヲ</hi>子<hi rend="small">ニハ</hi>主<hi rend="small">ル㆓</hi>青</ab>
+<ab xml:id="c024L03" type="column" n="L03">盲白翳<hi rend="small">ヲ㆒</hi>明<hi rend="small">ニシ㆑</hi>目<hi rend="small">ヲ</hi>除<hi rend="small">キ㆑</hi>邪<hi rend="small">ヲ</hi>利<hi rend="small">シ㆓</hi>大小便<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆑</hi>寒</ab>
+<ab xml:id="c024L04" type="column" n="L04">熱<hi rend="small">ヲ</hi>殺<hi rend="small">ス㆑</hi>蛔蟲<hi rend="small">ヲ</hi>久<hi rend="small">ク</hi>服<hi rend="small">スレハ</hi>益<hi rend="small">シ㆑</hi>氣力<hi rend="small">ヲ</hi>輕<hi rend="small">ン㆑</hi>身<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>饑</ab>
+<ab xml:id="c024L05" type="column" n="L05">馬齒莧<hi rend="small">又<hi rend="small">ハ</hi>名<hi rend="small">㆓</hi>五行草<hi rend="small">ト㆒</hi>｜俗<hi rend="small">ニ</hi>名<hi rend="small">㆓</hi>醬瓣草<hi rend="small">㆒</hi></hi></ab>
+<ab xml:id="c024L06" type="column" n="L06">馬齒莧<hi rend="small">スベリヒユハ</hi>味酸<hi rend="small">ク</hi>氣寒性滑<hi rend="small">ニシ</hi>無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>目盲</ab>
+<ab xml:id="c024L07" type="column" n="L07">白翳<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>大小便<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>赤白下<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆑</hi>寒熱<hi rend="small">ヲ</hi></ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">殺<hi rend="small">シ㆑</hi>諸蟲<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>破<hi rend="small">ル㆓</hi>癥結癰瘡<hi rend="small">ヲ㆒</hi>服<hi rend="small">セハ㆑</hi>之長</ab>
+<ab xml:id="c025R02" type="column" n="R02">年<hi rend="small">ニシテ</hi>不<hi rend="small">㆑</hi>老<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c025R03" type="column" n="R03">茄<hi rend="small">一<hi rend="small">ハ</hi>名<hi rend="small">㆓</hi>落蘇<hi rend="small">ト㆒</hi>一名<hi rend="small">㆓</hi>崑｜崙瓜<hi rend="small">㆒</hi>一名<hi rend="small">㆓</hi>草鼈甲<hi rend="small">㆒</hi></hi></ab>
+<ab xml:id="c025R04" type="column" n="R04">茄<hi rend="small">ナスヒハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒治<hi rend="small">㆓</hi>寒熱五臟<hi rend="small">ノ</hi>勞及温</ab>
+<ab xml:id="c025R05" type="column" n="R05">病傳尸勞氣<hi rend="small">ヲ㆒</hi>凡<hi rend="small">ソ</hi>久冷<hi rend="small">ノ</hi>人不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多食<hi rend="small">フ㆒</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06">損<hi rend="small">㆑</hi>人<hi rend="small">ヲ</hi>動<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>發<hi rend="small">ス㆓</hi>瘡及<hi rend="small">ヒ</hi>痼疾<hi rend="small">ヲ㆒</hi>秋<hi rend="small">ノ</hi>茄尤<hi rend="small">モ</hi>不</ab>
+<ab xml:id="c025R07" type="column" n="R07">宜<hi rend="small">㆑</hi>食<hi rend="small">㆑</hi>蔬圃<hi rend="small">ノ</hi>中惟<hi rend="small">タ</hi>此<hi rend="small">レ</hi>無<hi rend="small">㆑</hi>益丹溪<hi rend="small">カ</hi>謂<hi rend="small">ク</hi>茄<hi rend="small">ハ</hi></ab>
+<ab xml:id="c025L01" type="column" n="L01">屬<hi rend="small">ス㆑</hi>土<hi rend="small">ニ</hi>故<hi rend="small">ニ</hi>甘<hi rend="small">ク</hi>而<hi rend="small">シテ</hi>喜<hi rend="small">テ</hi>降<hi rend="small">ス㆑</hi>火<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c025L02" type="column" n="L02">菠薐菜</ab>
+<ab xml:id="c025L03" type="column" n="L03">菠薐菜<hi rend="small"><hi rend="small">カラナハ</hi>｜<hi rend="small">ハウレンサウ</hi></hi>味冷微<hi rend="small">シ</hi>毒<hi rend="small">アリ</hi>利<hi rend="small">シ㆑</hi>五臟<hi rend="small">ヲ</hi>通<hi rend="small">フ㆑</hi>腸胃<hi rend="small">ヲ</hi>劉</ab>
+<ab xml:id="c025L04" type="column" n="L04">禹錫<hi rend="small">カ</hi>佳話録<hi rend="small">ニ</hi>云此<hi rend="small">ノ</hi>菜來<hi rend="small">レリ㆑</hi>自<hi rend="small">リ㆓</hi>西域<hi rend="small">ノ</hi>頗</ab>
+<ab xml:id="c025L05" type="column" n="L05">稜國<hi rend="small">㆒</hi>誤<hi rend="small">テ</hi>呼<hi rend="small">フ㆓</hi>菠薐<hi rend="small">ト㆒</hi></ab>
+<ab xml:id="c025L06" type="column" n="L06">薺菜<hi rend="small">即<hi rend="small">チ</hi>野菜<hi rend="small">ス</hi></hi></ab>
+<ab xml:id="c025L07" type="column" n="L07">薺菜<hi rend="small">ナツナハ</hi>味甘氣温無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>利<hi rend="small">シ㆑</hi>肝氣<hi rend="small">ヲ</hi>和<hi rend="small">スルヲ㆑</hi>中<hi rend="small">ヲ</hi></ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">其<hi rend="small">ノ</hi>實<hi rend="small">ニヲ</hi>名<hi rend="small">ク㆓</hi>葶藶子<hi rend="small">ト㆒</hi>主<hi rend="small">リ㆓</hi>明<hi rend="small">ニシ㆑</hi>目<hi rend="small">ヲ</hi>目暴<hi rend="small">ニハカニ</hi>赤<hi rend="small">ナリ</hi>痛<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R02" type="column" n="R02">去<hi rend="small">ル㆑</hi>障翳<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c026R03" type="column" n="R03">昆布</ab>
+<ab xml:id="c026R04" type="column" n="R04">昆布<hi rend="small">コブハ</hi>味<hi rend="small">ヒ</hi>鹹寒滑無<hi rend="small">㆑</hi>毒治<hi rend="small">㆓</hi>十二種水種</ab>
+<ab xml:id="c026R05" type="column" n="R05">癭瘤聚結鼠瘻<hi rend="small">ヲ㆒</hi>含<hi rend="small">ミ㆑</hi>之<hi rend="small">ヲ</hi>嚥<hi rend="small">ム㆑</hi>汁<hi rend="small">ヲ</hi>治<hi rend="small">ス㆓</hi>陰㿉</ab>
+<ab xml:id="c026R06" type="column" n="R06">疝腫<hi rend="small">ヲ㆒</hi>○孟詵<hi rend="small">カ</hi>曰昆布<hi rend="small">ハ</hi>下<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>久<hi rend="small">ク</hi>服<hi rend="small">シハ</hi>瘦</ab>
+<ab xml:id="c026R07" type="column" n="R07">人<hi rend="small">ヲ㆑</hi>無<hi rend="small">㆓</hi>癭氣<hi rend="small">㆒</hi>人勿<hi rend="small">レ㆓</hi>久食<hi rend="small">㆒</hi>凡<hi rend="small">ソ</hi>海中<hi rend="small">ノ</hi>菜皆<hi rend="small">ナ</hi></ab>
+<ab xml:id="c026L01" type="column" n="L01">損<hi rend="small">ス㆑</hi>人<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多食<hi rend="small">フ㆒</hi></ab>
+<ab xml:id="c026L02" type="column" n="L02">紫菜</ab>
+<ab xml:id="c026L03" type="column" n="L03">紫菜<hi rend="small">アマノリ</hi>味甘<hi rend="small">ク</hi>寒下<hi rend="small">シ㆑</hi>熱<hi rend="small">ヲ</hi>解<hi rend="small">シ㆑</hi>煩<hi rend="small">ヲ</hi>療<hi rend="small">ス㆓</hi>癭瘤結氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>腹痛<hi rend="small">シ㆒</hi>發<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>吐<hi rend="small">セ㆑</hi>白沫<hi rend="small">ヲ</hi>飲<hi rend="small">メハ㆓</hi>少</ab>
+<ab xml:id="c026L05" type="column" n="L05">醋<hi rend="small">ヲ㆒</hi>即<hi rend="small">チ</hi>消<hi rend="small">ス</hi>其<hi rend="small">ノ</hi>中<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>小螺螄<hi rend="small">㆒</hi>誤<hi rend="small">テ</hi>食<hi rend="small">ヘハ</hi>損<hi rend="small">ス㆑</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c026L06" type="column" n="L06">須<hi rend="small">ク㆓</hi>擇<hi rend="small">ヒ</hi>出<hi rend="small">ス㆒</hi>凡<hi rend="small">ソ</hi>海菜<hi rend="small">ハ</hi>皆<hi rend="small">ナ</hi>然<hi rend="small">リ</hi></ab>
+<ab xml:id="c026L07" type="column" n="L07">陟釐</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">陟釐<hi rend="small">アヲノリ</hi>味<hi rend="small">ヒ</hi>甘<hi rend="small">ク</hi>大温無<hi rend="small">㆑</hi>毒治<hi rend="small">ス㆓</hi>心腹大寒<hi rend="small">ヲ㆒</hi>温<hi rend="small">メ</hi></ab>
+<ab xml:id="c027R02" type="column" n="R02">中<hi rend="small">ヲ㆑</hi>消<hi rend="small">シ㆑</hi>穀<hi rend="small">ヲ</hi>強<hi rend="small">フシ㆓</hi>胃<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi>止<hi rend="small">ム㆓</hi>洩痢<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">鹿角菜</ab>
+<ab xml:id="c027R04" type="column" n="R04">鹿角菜<hi rend="small">ヒジキハ</hi>大寒無<hi rend="small">㆑</hi>毒下<hi rend="small">シ㆑</hi>熱<hi rend="small">ヲ</hi>動<hi rend="small">ス㆑</hi>風<hi rend="small">ヲ</hi>療<hi rend="small">シ㆓</hi>小兒<hi rend="small">ノ</hi></ab>
+<ab xml:id="c027R05" type="column" n="R05">骨蒸<hi rend="small">ヲ㆒</hi>解<hi rend="small">ス㆓</hi>肌熱<hi rend="small">ヲ㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>久<hi rend="small">ク</hi>食<hi rend="small">㆒</hi></ab>
+<ab xml:id="c027R06" type="column" n="R06">水芹</ab>
+<ab xml:id="c027R07" type="column" n="R07">水芹<hi rend="small">セリハ</hi>味甘<hi rend="small">ク</hi>平寒無<hi rend="small">㆑</hi>毒養<hi rend="small">ヒ㆑</hi>精<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>保<hi rend="small">シ㆑</hi>血</ab>
+<ab xml:id="c027L01" type="column" n="L01">脉<hi rend="small">ヲ</hi>消<hi rend="small">シ㆑</hi>煩渇<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲ</hi>肥健<hi rend="small">ニシテ</hi>嗜<hi rend="small">タシム㆑</hi>食<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027L02" type="column" n="L02">蕨<hi rend="small">生<hi rend="small">スル㆓</hi>山中<hi rend="small">ニ㆒</hi>者<hi rend="small">ハ</hi>有<hi rend="small">㆑</hi>毒澄<hi rend="small">マシ㆓</hi>其<hi rend="small">ノ</hi>粉<hi rend="small">ヲ㆒</hi>而食<hi rend="small">フ</hi>｜呉<hi rend="small">ノ</hi>西山<hi rend="small">ニモ</hi>亦有<hi rend="small">㆑</hi>之不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食也</hi></ab>
+<ab xml:id="c027L03" type="column" n="L03">蕨<hi rend="small">ワラヒハ</hi>味甘寒<hi rend="small">ニシ</hi>滑<hi rend="small">ス</hi>去<hi rend="small">リ㆓</hi>暴熱<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆑</hi>水道<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>睡<hi rend="small">ラ㆒</hi></ab>
+<ab xml:id="c027L04" type="column" n="L04">弱<hi rend="small">クス㆑</hi>陽<hi rend="small">ヲ</hi>小兒食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>脚軟<hi rend="small">ナリテ</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>行<hi rend="small">コト</hi>四皓</ab>
+<ab xml:id="c027L05" type="column" n="L05">食<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>而壽<hi rend="small">リ</hi>夷齊<hi rend="small">ハ</hi>食<hi rend="small">テ㆑</hi>蕨<hi rend="small">ヲ</hi>而殂<hi rend="small">ス</hi>固<hi rend="small">ニ</hi>非<hi rend="small">㆓</hi>良</ab>
+<ab xml:id="c027L06" type="column" n="L06">物<hi rend="small">㆒</hi></ab>
+<ab xml:id="c027L07" type="column" n="L07">白苣</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">白苣<hi rend="small">チサハ</hi>味苦<hi rend="small">ク</hi>寒一<hi rend="small">ニ</hi>云平補<hi rend="small">ヒ㆑</hi>筋骨<hi rend="small">ヲ</hi>利<hi rend="small">㆑</hi>五臟</ab>
+<ab xml:id="c028R02" type="column" n="R02">開<hi rend="small">キ㆓</hi>胸膈<hi rend="small">ノ</hi>擁氣<hi rend="small">ヲ㆒</hi>通<hi rend="small">シ㆑</hi>經絡<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>脾氣<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi></ab>
+<ab xml:id="c028R03" type="column" n="R03">齒白<hi rend="small">ク</hi>聰明<hi rend="small">ニシテ</hi>少<hi rend="small">スクナカラ㆑</hi>睡<hi rend="small">リ㆒</hi>可<hi rend="small">㆓</hi>常<hi rend="small">ニ</hi>食<hi rend="small">フ㆒</hi></ab>
+<ab xml:id="c028R04" type="column" n="R04">蓴</ab>
+<ab xml:id="c028R05" type="column" n="R05">蓴<hi rend="small">ヌナハハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>消渇熱脾<hi rend="small">ヲ㆒</hi>下<hi rend="small">シ㆑</hi>水<hi rend="small">ヲ</hi>利<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c028R06" type="column" n="R06">小便<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028R07" type="column" n="R07">百合</ab>
+<ab xml:id="c028L01" type="column" n="L01">百合<hi rend="small">ユリハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>邪氣腹脹浮腫</ab>
+<ab xml:id="c028L02" type="column" n="L02">心痛乳難喉痺<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>大小便<hi rend="small">ヲ㆒</hi>補<hi rend="small">ヒ㆑</hi>中<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi></ab>
+<ab xml:id="c028L03" type="column" n="L03">氣<hi rend="small">ヲ</hi>止<hi rend="small">メ㆓</hi>顛狂涕涙<hi rend="small">ヲ㆒</hi>定<hi rend="small">シツメ㆓</hi>心志<hi rend="small">ヲ㆒</hi>殺<hi rend="small">ス㆓</hi>蟲毒<hi rend="small">ヲ㆒</hi>搗<hi rend="small">ツキ</hi></ab>
+<ab xml:id="c028L04" type="column" n="L04">粉<hi rend="small">ニ㆑</hi>作<hi rend="small">リ㆑</hi>麵食<hi rend="small">ヘハ</hi>最<hi rend="small">モ</hi>益<hi rend="small">アリ㆓</hi>於人<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c028L05" type="column" n="L05">枸杞</ab>
+<ab xml:id="c028L06" type="column" n="L06">枸杞<hi rend="small">クコハ</hi>味苦<hi rend="small">ク</hi>寒根<hi rend="small">ハ</hi>大寒子<hi rend="small">ニハ</hi>微寒無<hi rend="small">㆑</hi>毒無<hi rend="small">キ</hi></ab>
+<ab xml:id="c028L07" type="column" n="L07">刺<hi rend="small">ハリ㆑</hi>者<hi rend="small">ノ</hi>是<hi rend="small">ナリ</hi>其<hi rend="small">ノ</hi>莖葉<hi rend="small">ハ</hi>補<hi rend="small">ヒ㆑</hi>氣<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>精<hi rend="small">ヲ</hi>除<hi rend="small">キ㆑</hi>風<hi rend="small">ヲ</hi>明<hi rend="small">ニシ</hi></ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">目<hi rend="small">ヲ㆑</hi>堅<hi rend="small">シ㆓</hi>筋骨<hi rend="small">ヲ㆒</hi>補<hi rend="small">ヒ㆓</hi>勞傷<hi rend="small">ヲ㆒</hi>強<hi rend="small">クス㆓</hi>陰道<hi rend="small">ヲ㆒</hi>久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi></ab>
+<ab xml:id="c029R02" type="column" n="R02">人<hi rend="small">ヲシ</hi>長壽<hi rend="small">セフ㆒</hi></ab>
+<ab xml:id="c029R03" type="column" n="R03">五加　近道處々<hi rend="small">ニ</hi>有<hi rend="small">㆑</hi>之</ab>
+<ab xml:id="c029R04" type="column" n="R04">五加<hi rend="small">ウコキ</hi>皮同莖味<hi rend="small">ヒ</hi>辛温無<hi rend="small">㆑</hi>毒治<hi rend="small">ス㆓</hi>心腹疝</ab>
+<ab xml:id="c029R05" type="column" n="R05">氣腹痛<hi rend="small">ヲ㆒</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>療<hi rend="small">シ㆑</hi>躄<hi rend="small">ヲ</hi>補<hi rend="small">ヒ㆑</hi>中<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>精<hi rend="small">ヲ</hi>堅<hi rend="small">㆓</hi>筋</ab>
+<ab xml:id="c029R06" type="column" n="R06">骨<hi rend="small">ヲ㆒</hi>強<hi rend="small">ス㆓</hi>志意<hi rend="small">ヲ㆒</hi>久服<hi rend="small">レハ</hi>輕<hi rend="small">シ㆑</hi>身<hi rend="small">ヲ</hi>耐<hi rend="small">フ㆑</hi>老<hi rend="small">ニ</hi>葉作<hi rend="small">リ㆑</hi>蔬<hi rend="small">ト</hi></ab>
+<ab xml:id="c029R07" type="column" n="R07">食<hi rend="small">フ</hi>去<hi rend="small">㆓</hi>皮膚風湿<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c029L01" type="column" n="L01">石耳</ab>
+<ab xml:id="c029L02" type="column" n="L02">石耳<hi rend="small">イハタケハ</hi>石涯<hi rend="small">ノ</hi>上<hi rend="small">ニ</hi>所<hi rend="small">ノ㆑</hi>生<hi rend="small">スル</hi>者之出<hi rend="small">ル㆓</hi>天台山廬山</ab>
+<ab xml:id="c029L03" type="column" n="L03">等<hi rend="small">ニ㆒</hi>名<hi rend="small">ク㆓</hi>山靈芝<hi rend="small">ト㆒</hi>方中<hi rend="small">ニ</hi>名<hi rend="small">テ</hi>曰<hi rend="small">㆓</hi>靈芝<hi rend="small">ト㆒</hi>味甘<hi rend="small">ク</hi></ab>
+<ab xml:id="c029L04" type="column" n="L04">平無<hi rend="small">㆑</hi>毒久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>延<hi rend="small">ヘ㆑</hi>年<hi rend="small">ヲ</hi>益<hi rend="small">シ㆓</hi>顔色<hi rend="small">ヲ㆒</hi>至<hi rend="small">テ㆑</hi>老<hi rend="small">ニ</hi>不</ab>
+<ab xml:id="c029L05" type="column" n="L05">改<hi rend="small">メ㆑</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>不<hi rend="small">㆑</hi>餓大小便<hi rend="small">モ</hi>亦<hi rend="small">タ</hi>少<hi rend="small">ナク㆒</hi></ab>
+<ab xml:id="c029L06" type="column" n="L06">苦芺<hi rend="small">音澳○村人搗<hi rend="small">チ</hi>去<hi rend="small">㆑</hi>汁<hi rend="small">ヲ</hi>和<hi rend="small">シ㆑</hi>｜米<hi rend="small">ニモ</hi>為<hi rend="small">ル㆑</hi>食<hi rend="small">ト</hi>色青<hi rend="small">ク</hi>久<hi rend="small">シク</hi>留不<hi rend="small">㆑</hi>敗</hi></ab>
+<ab xml:id="c029L07" type="column" n="L07">苦芺<hi rend="small">アサミノ</hi>味苦<hi rend="small">ク</hi>寒主<hi rend="small">ル㆓</hi>面目遍身漆瘡<hi rend="small">ウルシカフレ</hi>并<hi rend="small">ニ</hi>丹<hi rend="small">ハレリ</hi></ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">毒<hi rend="small">ヲ㆒</hi>生<hi rend="small">ス㆓</hi>山谷下湿<hi rend="small">ノ</hi>處<hi rend="small">ニ㆒</hi>浙東<hi rend="small">ノ</hi>人清明<hi rend="small">ノ</hi>節<hi rend="small">ニ</hi></ab>
+<ab xml:id="c030R02" type="column" n="R02">争<hi rend="small">テ</hi>取<hi rend="small">テ㆓</hi>嫩<hi rend="small">ワカキ</hi>者<hi rend="small">ヲ㆒</hi>生食<hi rend="small">フ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">㆓</hi>一年不<hi rend="small">㆑</hi>生<hi rend="small">ス㆓</hi>瘡</ab>
+<ab xml:id="c030R03" type="column" n="R03">疥<hi rend="small">ヲ㆒</hi>又煎<hi rend="small">シ㆑</hi>湯<hi rend="small">ニ</hi>洗<hi rend="small">テ㆑</hi>痔瘡<hi rend="small">ヲ</hi>甚<hi rend="small">タ</hi>驗<hi rend="small">アリ</hi></ab>
+<ab xml:id="c030R04" type="column" n="R04">山藥<hi rend="small">皮<hi rend="small">ハ</hi>褐<hi rend="small">テ</hi>肉白<hi rend="small">キヲ</hi>名<hi rend="small">ク㆓</hi>山藥<hi rend="small">ト㆒</hi>皮黄黒<hi rend="small">ニシ</hi>｜而虚<hi rend="small">ヒナタヲ</hi>名<hi rend="small">ク㆓</hi>薯蕷<hi rend="small">㆒</hi>鄭越<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>生<hi rend="small">スル</hi>者<hi rend="small">ヲ</hi></hi></ab>
+<ab xml:id="c030R05" type="column" n="R05">名<hi rend="small">㆓</hi><hi rend="small">薯<hi rend="small">ト㆒</hi></hi></ab>
+<ab xml:id="c030R06" type="column" n="R06">山藥<hi rend="small">ヤマノイモハ</hi>味<hi rend="small">ヒ</hi>温平無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>傷中<hi rend="small">ヲ㆒</hi>補<hi rend="small">ヒ㆑</hi>虚羸<hi rend="small">ヲ</hi>除<hi rend="small">キ㆓</hi></ab>
+<ab xml:id="c030R07" type="column" n="R07">寒熱邪氣<hi rend="small">ヲ㆒</hi>補<hi rend="small">ヒ㆑</hi>中<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣力<hi rend="small">ヲ</hi>長<hi rend="small">ス㆑</hi>肌肉<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c030L01" type="column" n="L01">芋</ab>
+<ab xml:id="c030L02" type="column" n="L02">芋<hi rend="small">イモハ</hi>一<hi rend="small">ニハ</hi>名<hi rend="small">ク㆓</hi>土芝<hi rend="small">ト㆒</hi>一<hi rend="small">ニハ</hi>名<hi rend="small">㆓</hi>蹲<hi rend="small">ソン</hi>鴟<hi rend="small">シト㆒</hi>味平<hi rend="small">ナリ</hi>水田<hi rend="small">ニ</hi>宜<hi rend="small">ク</hi></ab>
+<ab xml:id="c030L03" type="column" n="L03">種<hi rend="small">㆑</hi>之<hi rend="small">㆑</hi>莖<hi rend="small">イモハ</hi>可<hi rend="small">㆑</hi>作<hi rend="small">ス㆓</hi>羹膳及<hi rend="small">ヒ</hi>葅<hi rend="small">ト㆒</hi>又能<hi rend="small">ク</hi>愈<hi rend="small">ス㆓</hi>蜂<hi rend="small">ノ</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">螫<hi rend="small">サシタルヲ㆒</hi>其<hi rend="small">ノ</hi>頭<hi rend="small">ニ</hi>大<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>魁<hi rend="small">ト</hi>小<hi rend="small">ナルヲ</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>子<hi rend="small">ト</hi>久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c030L05" type="column" n="L05">令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>虚勞<hi rend="small">シ</hi>無<hi rend="small">㆑</hi>力<hi rend="small">㆒</hi>荒年可<hi rend="small">㆓</hi>以<hi rend="small">テ</hi>療<hi rend="small">ス㆑</hi>餓<hi rend="small">ヲ㆒</hi>小</ab>
+<ab xml:id="c030L06" type="column" n="L06">兒食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>滯<hi rend="small">ラス㆓</hi>胃氣<hi rend="small">ヲ㆒</hi>有<hi rend="small">ル㆓</hi>風疾<hi rend="small">㆒</hi>者<hi rend="small">ハ</hi>忌<hi rend="small">ム㆑</hi>食<hi rend="small">コト㆑</hi>之</ab>
+<ab xml:id="c030L07" type="column" n="L07">冬月<hi rend="small">ニ</hi>食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>發<hi rend="small">セ㆑</hi>病<hi rend="small">ヲ</hi>野芋<hi rend="small">タウノイモハ</hi>毒少<hi rend="small">シ</hi>青芋</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">毒多<hi rend="small">シ</hi>野芋<hi rend="small">ハ</hi>殺<hi rend="small">ス㆑</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c031R02" type="column" n="R02">蒟蒻<hi rend="small">又<hi rend="small">ハ</hi>名<hi rend="small">㆓</hi>庄頭生戟<hi rend="small">ト㆒</hi>入<hi rend="small">テ㆑</hi>喉<hi rend="small">ニ</hi>｜出<hi rend="small">ス㆑</hi>血毒獰<hi rend="small">ク</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食</hi></ab>
+<ab xml:id="c031R03" type="column" n="R03">蒟蒻<hi rend="small">コンニヤクハ</hi>味辛<hi rend="small">ク</hi>性冷主<hi rend="small">ル㆓</hi>消渇<hi rend="small">ヲ㆒</hi>採<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>根<hi rend="small">ヲ㆒</hi>搗<hi rend="small">ウチ</hi>碎<hi rend="small">クタキ</hi></ab>
+<ab xml:id="c031R04" type="column" n="R04">以<hi rend="small">テ㆓</hi>灰汁<hi rend="small">アクヲ㆒</hi>煮<hi rend="small">テ</hi>之成<hi rend="small">ス㆑</hi>餅<hi rend="small">ト</hi></ab>
+<ab xml:id="c031R05" type="column" n="R05">紫蘇</ab>
+<ab xml:id="c031R06" type="column" n="R06">紫蘇<hi rend="small">シソハ</hi>味辛<hi rend="small">ク</hi>甘氣温主<hi rend="small">ル㆑</hi>下<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>除<hi rend="small">キ㆑</hi>寒中<hi rend="small">ヲ</hi>解<hi rend="small">シ</hi></ab>
+<ab xml:id="c031R07" type="column" n="R07">肌<hi rend="small">ヲ㆑</hi>發<hi rend="small">シ㆑</hi>表<hi rend="small">ヲ</hi>通<hi rend="small">シ㆑</hi>心經<hi rend="small">ヲ</hi>治<hi rend="small">シ㆓</hi>心腹<hi rend="small">ノ</hi>脹滿<hi rend="small">ヲ㆒</hi>開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c031L01" type="column" n="L01">下<hi rend="small">シ㆑</hi>便<hi rend="small">ヲ</hi>止<hi rend="small">メ㆓</hi>脚氣<hi rend="small">ヲ㆒</hi>通<hi rend="small">ス㆓</hi>大小腸<hi rend="small">ヲ㆒</hi>子<hi rend="small">ミ</hi>尤<hi rend="small">モ</hi>良<hi rend="small">シ</hi></ab>
+<ab xml:id="c031L02" type="column" n="L02">筍</ab>
+<ab xml:id="c031L03" type="column" n="L03">筍<hi rend="small">タケノコハ</hi>味甘<hi rend="small">ク</hi>微寒無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆑</hi>消渇<hi rend="small">ヲ</hi>利<hi rend="small">シ㆑</hi>水道<hi rend="small">ヲ</hi>下<hi rend="small">シ</hi></ab>
+<ab xml:id="c031L04" type="column" n="L04">氣<hi rend="small">ヲ㆑</hi>除<hi rend="small">キ㆑</hi>煩<hi rend="small">ヲ</hi>理<hi rend="small">ス㆓</hi>風熱脚氣<hi rend="small">ヲ㆒</hi>多食<hi rend="small">ヘハ</hi>動<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>發<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c031L05" type="column" n="L05">冷氣冷癥<hi rend="small">ヲ㆒</hi>蒸煮<hi rend="small">テ</hi>彌々佳<hi rend="small">シ</hi>苦筍<hi rend="small">ハ</hi>味苦<hi rend="small">ク</hi>寒</ab>
+<ab xml:id="c031L06" type="column" n="L06">治<hi rend="small">シ㆑</hi>不<hi rend="small">ルヲ㆑</hi>睡<hi rend="small">ニ</hi>去<hi rend="small">ル㆓</hi>面目并<hi rend="small">ニ</hi>舌上<hi rend="small">ノ</hi>黄<hi rend="small">ヲ㆒</hi>淡筍<hi rend="small">ハ</hi>即<hi rend="small">チ</hi></ab>
+<ab xml:id="c031L07" type="column" n="L07">中母筍<hi rend="small">ナリ</hi>味甘<hi rend="small">シ</hi>主<hi rend="small">ル㆔</hi>消<hi rend="small">シ㆑</hi>痰<hi rend="small">ヲ</hi>除<hi rend="small">ヲ㆓</hi>熱任壮熱</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">頭痛頭風<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c032R02" type="column" n="R02">蕈　蘑菰<hi rend="small">ヒラタケ</hi></ab>
+<ab xml:id="c032R03" type="column" n="R03">蕈<hi rend="small">タケハ</hi>地<hi rend="small">ニ</hi>生<hi rend="small">スル</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>菌<hi rend="small">ト</hi>木<hi rend="small">ニ</hi>生<hi rend="small">スル</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>檽<hi rend="small">ト</hi>江南<hi rend="small">ノ</hi>人</ab>
+<ab xml:id="c032R04" type="column" n="R04">呼<hi rend="small">テ</hi>爲<hi rend="small">㆑</hi>蕈<hi rend="small">ト</hi>味鹹<hi rend="small">ク</hi>甘<hi rend="small">シ</hi>平微温小毒<hi rend="small">アリ</hi>主<hi rend="small">リ㆑</hi>心</ab>
+<ab xml:id="c032R05" type="column" n="R05">痛<hi rend="small">ヲ</hi>温<hi rend="small">メ㆑</hi>中<hi rend="small">ヲ</hi>去<hi rend="small">ル㆓</hi>蛇螫<hi rend="small">ノ</hi>毒蚘蟲寸白蟲諸</ab>
+<ab xml:id="c032R06" type="column" n="R06">蟲<hi rend="small">ヲ㆒</hi>今<hi rend="small">ノ</hi>世<hi rend="small">ニ</hi>所<hi rend="small">㆑</hi>通用<hi rend="small">スル</hi>者<hi rend="small">ノ</hi>一<hi rend="small">ニハ</hi>曰<hi rend="small">ク</hi>菰子<hi rend="small">ハ</hi>生<hi rend="small">ス㆓</hi>於</ab>
+<ab xml:id="c032R07" type="column" n="R07">深山<hi rend="small">ノ</hi>爛楓木<hi rend="small">ノ</hi>上<hi rend="small">ニ㆒</hi>小<hi rend="small">シキヲ㆓</hi>於菌<hi rend="small">㆒</hi>而薄<hi rend="small">シ</hi>黄黒</ab>
+<ab xml:id="c032L01" type="column" n="L01">色<hi rend="small">ニシ</hi>味甚香美<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">ス㆓</hi>香蕈<hi rend="small">ト㆒</hi>最<hi rend="small">モ</hi>爲<hi rend="small">タリ㆓</hi>佳品<hi rend="small">㆒</hi></ab>
+<ab xml:id="c032L02" type="column" n="L02">大抵食<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>不<hi rend="small">㆓</hi>甚<hi rend="small">タ</hi>益<hi rend="small">アル㆑</hi>人<hi rend="small">ニ㆒</hi>也</ab>
+<ab xml:id="c032L03" type="column" n="L03">木耳</ab>
+<ab xml:id="c032L04" type="column" n="L04">木耳<hi rend="small">キクラケハ</hi>凡<hi rend="small">ソ</hi>木上<hi rend="small">ニ</hi>所<hi rend="small">ノ㆑</hi>生<hi rend="small">スル</hi>者<hi rend="small">ヲ</hi>曰<hi rend="small">㆓</hi>木耳<hi rend="small">ト㆒</hi>主<hi rend="small">ル㆓</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c032L05" type="column" n="L05">輕<hi rend="small">クシ㆑</hi>身<hi rend="small">ヲ</hi>強<hi rend="small">クスルヲ㆑</hi>志<hi rend="small">ヲ㆒</hi>一<hi rend="small">ニハ</hi>云平<hi rend="small">ニ</hi>利<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>宣<hi rend="small">ヘ㆓</hi>腸胃<hi rend="small">ノ</hi></ab>
+<ab xml:id="c032L06" type="column" n="L06">氣<hi rend="small">ヲ㆒</hi>排<hi rend="small">ハラヒ㆓</hi>毒氣<hi rend="small">ヲ㆒</hi>壓<hi rend="small">ス㆓</hi>丹石<hi rend="small">ノ</hi>熱<hi rend="small">ヲ㆒</hi>又主<hi rend="small">ル㆓</hi>血衂<hi rend="small">ヲ㆒</hi>不</ab>
+<ab xml:id="c032L07" type="column" n="L07">可<hi rend="small">㆓</hi>多<hi rend="small">ク</hi>食<hi rend="small">㆒</hi>日用本艸曰木耳<hi rend="small">ハ</hi>味性冷<hi rend="small">ニシ</hi></ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">無<hi rend="small">㆑</hi>毒治<hi rend="small">ス㆓</hi>腸癖下血<hi rend="small">ヲ㆒</hi>又涼<hi rend="small">ス㆑</hi>血<hi rend="small">ヲ</hi>小兒食<hi rend="small">ヘ</hi></ab>
+<ab xml:id="c033R02" type="column" n="R02">之<hi rend="small">ヲ㆑</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆓</hi>尅化<hi rend="small">スル㆒</hi>東坡<hi rend="small">カ</hi>詩<hi rend="small">ニ</hi>云况<hi rend="small">ヤ</hi>是<hi rend="small">レ</hi>桑鵞<hi rend="small">ト</hi></ab>
+<ab xml:id="c033R03" type="column" n="R03">與<hi rend="small">㆓</hi>樹雞<hi rend="small">㆒</hi>即<hi rend="small">チ</hi>此<hi rend="small">レ</hi>也</ab>
+<ab xml:id="c033R04" type="column" n="R04">蓼</ab>
+<ab xml:id="c033R05" type="column" n="R05">蓼<hi rend="small">タデハ</hi>味辛<hi rend="small">ク</hi>氣温無<hi rend="small">シ㆑</hi>毒主<hi rend="small">ル㆓</hi>明<hi rend="small">ニシ㆑</hi>目<hi rend="small">ヲ</hi>温<hi rend="small">メ㆑</hi>中<hi rend="small">ヲ</hi>耐<hi rend="small">ヘ㆑</hi>風</ab>
+<ab xml:id="c033R06" type="column" n="R06">寒<hi rend="small">㆒</hi>下<hi rend="small">シ㆑</hi>水氣<hi rend="small">ヲ</hi>面目<hi rend="small">ノ</hi>浮腫癰瘍瘰癧<hi rend="small">ヲ㆒</hi>歸<hi rend="small">ス</hi></ab>
+<ab xml:id="c033R07" type="column" n="R07">鼻<hi rend="small">ニ㆑</hi>除<hi rend="small">ク㆓</hi>腎氣<hi rend="small">ヲ㆒</hi>葉<hi rend="small">ハ</hi>歸<hi rend="small">ス㆑</hi>舌<hi rend="small">ニ</hi>除<hi rend="small">キ㆓</hi>大小腸氣<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス</hi></ab>
+<ab xml:id="c033L01" type="column" n="L01">中<hi rend="small">ヲ㆑</hi>霍亂轉筋<hi rend="small">ニ</hi>多<hi rend="small">ク</hi>取<hi rend="small">テ</hi>煮<hi rend="small">テ㆑</hi>湯<hi rend="small">ニ</hi>及<hi rend="small">テ㆑</hi>熱<hi rend="small">スルニ</hi>將<hi rend="small">㆑</hi>脚<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c033L02" type="column" n="L02">又搗<hi rend="small">ツイテ</hi>傅<hi rend="small">ツク㆓</hi>小兒<hi rend="small">ノ</hi>頭瘡<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c033L03" type="column" n="L03">葛根</ab>
+<ab xml:id="c033L04" type="column" n="L04">葛根<hi rend="small">クスノ</hi>子<hi rend="small">ハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>癰腫悪瘡<hi rend="small">ヲ㆒</hi>冬月<hi rend="small">ニ</hi></ab>
+<ab xml:id="c033L05" type="column" n="L05">取<hi rend="small">テ㆓</hi>生<hi rend="small">ナマ</hi>者<hi rend="small">ヲ㆒</hi>以<hi rend="small">㆓</hi>水中<hi rend="small">ニテ㆒</hi>揉<hi rend="small">モミ</hi>出<hi rend="small">シ㆑</hi>粉成<hi rend="small">ヲ㆑</hi>漿<hi rend="small">タシト</hi>煎沸</ab>
+<ab xml:id="c033L06" type="column" n="L06">湯<hi rend="small">ニ</hi>擘<hi rend="small">ツミサイテ㆑</hi>塊<hi rend="small">ヲ</hi>下<hi rend="small">ス㆑</hi>湯中<hi rend="small">ニ</hi>良久<hi rend="small">シク</hi>色<hi rend="small">ロ</hi>如<hi rend="small">シ㆑</hi>膠<hi rend="small">ノ</hi>其<hi rend="small">ノ</hi>體</ab>
+<ab xml:id="c033L07" type="column" n="L07">甚<hi rend="small">タ</hi>靭<hi rend="small">シナリ</hi>以<hi rend="small">テ㆑</hi>蜜湯<hi rend="small">ヲ</hi>拌<hi rend="small">カキマセテ</hi>食<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>加<hi rend="small">ヘテ㆓</hi>生薑屑<hi rend="small">ヲ㆒</hi>尤<hi rend="small">モ</hi></ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">佳<hi rend="small">シ</hi>治<hi rend="small">ス㆓</hi>中熱酒渇<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>利<hi rend="small">ス㆑</hi>小便<hi rend="small">ヲ</hi>切<hi rend="small">キリ</hi>片<hi rend="small">ヘイテ</hi></ab>
+<ab xml:id="c034R02" type="column" n="R02">點<hi rend="small">スルモ㆑</hi>茶<hi rend="small">ニ</hi>亦<hi rend="small">タ</hi>甘美<hi rend="small">シ</hi>又生<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>煨<hi rend="small">ウツミ</hi>熟<hi rend="small">シ</hi>食<hi rend="small">ヘハ㆑</hi>之極<hi rend="small">メテ</hi></ab>
+<ab xml:id="c034R03" type="column" n="R03">補<hi rend="small">フ</hi></ab>
+<ab xml:id="c034R04" type="column" n="R04">白蘘荷</ab>
+<ab xml:id="c034R05" type="column" n="R05">白蘘荷<hi rend="small">ミヤウガハ</hi>微温主<hi rend="small">ル㆓</hi>中蠱及<hi rend="small">ヒ</hi>瘧<hi rend="small">ヲ㆒</hi>有<hi rend="small">リ㆓</hi>赤白二</ab>
+<ab xml:id="c034R06" type="column" n="R06">種<hi rend="small">㆒</hi>根莖葉皆<hi rend="small">ナ</hi>可<hi rend="small">㆑</hi>爲<hi rend="small">ナス㆑</hi>葅<hi rend="small">ト</hi></ab>
+<ab xml:id="c034R07" type="column" n="R07">冬瓜</ab>
+<ab xml:id="c034L01" type="column" n="L01">冬瓜<hi rend="small">カモフリハ</hi>味甘<hi rend="small">ク</hi>平微寒主<hi rend="small">ル㆘</hi>除<hi rend="small">キ㆓</hi>小腹水脹<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>小</ab>
+<ab xml:id="c034L02" type="column" n="L02">便<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>耐<hi rend="small">ヘ㆑</hi>老<hi rend="small">ニ</hi>除<hi rend="small">キ㆑</hi>満<hi rend="small">ヲ</hi>去<hi rend="small">ルヲ㆗</hi>頭面<hi rend="small">ノ</hi>熱<hi rend="small">㆖</hi></ab>
+<ab xml:id="c034L03" type="column" n="L03">熱食<hi rend="small">スレハ</hi>者佳<hi rend="small">シ</hi>冷食<hi rend="small">スレハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>消痩<hi rend="small">セ㆒</hi>又煉<hi rend="small">リ㆓</hi>五</ab>
+<ab xml:id="c034L04" type="column" n="L04">臟<hi rend="small">ヲ㆒</hi>下<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>欲<hi rend="small">スル㆓</hi>輕健<hi rend="small">ヲ㆒</hi>者<hi rend="small">ハ</hi>食<hi rend="small">ヘ㆑</hi>之<hi rend="small">ヲ</hi>欲<hi rend="small">㆓</hi>肥胖<hi rend="small">ヲ㆒</hi>者<hi rend="small">ハ</hi></ab>
+<ab xml:id="c034L05" type="column" n="L05">勿<hi rend="small">レ㆑</hi>食<hi rend="small">フ</hi>霜降<hi rend="small">テ</hi>後方<hi rend="small">サニ</hi>可<hi rend="small">シ㆑</hi>食<hi rend="small">ツ</hi>不<hi rend="small">ハ㆑</hi>然<hi rend="small">カラ</hi>令<hi rend="small">ム㆔</hi>人<hi rend="small">ヲシテ</hi>成<hi rend="small">㆓</hi></ab>
+<ab xml:id="c034L06" type="column" n="L06">反胃<hi rend="small">ノ</hi>病<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c034L07" type="column" n="L07">甜瓜</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">甜瓜<hi rend="small">マクワハ</hi>寒無<hi rend="small">㆑</hi>毒少<hi rend="small">コシ</hi>食<hi rend="small">ヘハ</hi>主<hi rend="small">リ㆓</hi>消渇<hi rend="small">ヲ㆒</hi>除<hi rend="small">キ㆓</hi>煩熱<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c035R02" type="column" n="R02">小便<hi rend="small">ヲ㆒</hi>通<hi rend="small">ス㆓</hi>三焦<hi rend="small">ノ</hi>壅塞<hi rend="small">ヲ㆒</hi>夏月<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>中<hi rend="small">アテラ㆑</hi>暑氣<hi rend="small">ニ</hi></ab>
+<ab xml:id="c035R03" type="column" n="R03">兼<hi rend="small">テ</hi>主<hi rend="small">㆓</hi>口鼻<hi rend="small">ノ</hi>瘡<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">㆓</hi>陰下湿痒生<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c035R04" type="column" n="R04">瘡<hi rend="small">ヲ㆑</hi>動<hi rend="small">㆓</hi>宿冷<hi rend="small">ノ</hi>病并<hi rend="small">ニ</hi>虚熱<hi rend="small">ヲ㆒</hi>手脚無<hi rend="small">㆑</hi>力破<hi rend="small">フ</hi></ab>
+<ab xml:id="c035R05" type="column" n="R05">腹<hi rend="small">ヲ㆑</hi>落<hi rend="small">シ㆑</hi>水<hi rend="small">ニ</hi>沈<hi rend="small">ム</hi>者<hi rend="small">ノ</hi>雙頂雙蔕<hi rend="small">ノ</hi>者<hi rend="small">ノ</hi>皆<hi rend="small">ナ</hi>有<hi rend="small">㆑</hi>毒</ab>
+<ab xml:id="c035R06" type="column" n="R06">切<hi rend="small">ネンコロニ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食<hi rend="small">フ</hi></ab>
+<ab xml:id="c035R07" type="column" n="R07">越瓜</ab>
+<ab xml:id="c035L01" type="column" n="L01">越瓜<hi rend="small">シロウリ</hi>甘寒無<hi rend="small">㆑</hi>毒利<hi rend="small">㆓</hi>腸胃<hi rend="small">ヲ㆒</hi>止<hi rend="small">㆓</hi>煩渇<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス㆓</hi>小</ab>
+<ab xml:id="c035L02" type="column" n="L02">便<hi rend="small">ヲ㆒</hi>去<hi rend="small">㆓</hi>煩熱<hi rend="small">ヲ㆒</hi>久食<hi rend="small">スレハ</hi>益<hi rend="small">ス㆓</hi>腸胃<hi rend="small">ヲ㆒</hi>生<hi rend="small">ニシテ</hi>食<hi rend="small">スレハ</hi>多<hi rend="small">ク</hi>冷<hi rend="small">シ</hi></ab>
+<ab xml:id="c035L03" type="column" n="L03">中<hi rend="small">ヲ㆑</hi>動<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>心痛<hi rend="small">セ㆒</hi>臍下癥結<hi rend="small">ヲ</hi>發<hi rend="small">ス㆓</hi>諸</ab>
+<ab xml:id="c035L04" type="column" n="L04">瘡<hi rend="small">ヲ㆒</hi>又令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>虚弱<hi rend="small">セ㆒</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>行不<hi rend="small">㆑</hi>益<hi rend="small">㆓</hi>小兒<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c035L05" type="column" n="L05">綱目</ab>
+<ab xml:id="c035L06" type="column" n="L06">黄瓜<hi rend="small">按<hi rend="small">ニ</hi>月令<hi rend="small">ノ</hi>註<hi rend="small">ニアリ</hi>｜瓜<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>同</hi></ab>
+<ab xml:id="c035L07" type="column" n="L07">黄瓜<hi rend="small">キウリハ</hi>味甘<hi rend="small">ク</hi>寒有<hi rend="small">㆑</hi>毒不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多<hi rend="small">ク</hi>食<hi rend="small">フ㆒</hi></ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">瓠<hi rend="small">日用本草曰瓠子味甘<hi rend="small">ク</hi>平無｜毒<hi rend="small">㆑</hi>止<hi rend="small">メ㆓</hi>消渇<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>水道<hi rend="small">ヲ㆒</hi>下<hi rend="small">ス㆓</hi>熱氣<hi rend="small">ヲ㆒</hi></hi></ab>
+<ab xml:id="c036R02" type="column" n="R02">瓠<hi rend="small">ヒサコ</hi>味苦<hi rend="small">ク</hi>寒有<hi rend="small">リ㆑</hi>毒主<hi rend="small">リ㆓</hi>面目四肢<hi rend="small">ノ</hi>浮腫<hi rend="small">ヲ㆒</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c036R03" type="column" n="R03">水<hi rend="small">ヲ㆑</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>吐<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c036R04" type="column" n="R04">生薑<hi rend="small">乾薑○千金方曰黄帝云｜八月九月勿<hi rend="small">レ㆑</hi>食<hi rend="small">㆑</hi>薑<hi rend="small">ヲ</hi>傷<hi rend="small">㆓</hi>人<hi rend="small">ノ</hi>神<hi rend="small">ヲ㆒</hi></hi></ab>
+<ab xml:id="c036R05" type="column" n="R05"><hi rend="small">損<hi rend="small">㆑</hi>壽<hi rend="small">ヲ</hi>胡居士云薑<hi rend="small">ハ</hi>發<hi rend="small">ス㆓</hi>腹中<hi rend="small">ノ</hi>長蟲<hi rend="small">ヲ㆒</hi>｜久服<hi rend="small">ハ</hi>令<hi rend="small">㆔</hi>人<hi rend="small">ヲシ</hi>少<hi rend="small">ク㆑</hi>志<hi rend="small">ヲ</hi>少<hi rend="small">ク㆑</hi>智傷<hi rend="small">㆓</hi>心性<hi rend="small">ヲ㆒</hi></hi></ab>
+<ab xml:id="c036R06" type="column" n="R06">生薑<hi rend="small">ハシカミハ</hi>味辛<hi rend="small">ク</hi>甘<hi rend="small">シ</hi>氣微温去<hi rend="small">レハ㆑</hi>皮<hi rend="small">ヲ</hi>則<hi rend="small">チ</hi>熱<hi rend="small">ナリ</hi>主<hi rend="small">リ㆓</hi>傷</ab>
+<ab xml:id="c036R07" type="column" n="R07">寒頭痛鼻塞欬逆上氣<hi rend="small">ヲ㆒</hi>入<hi rend="small">テ㆑</hi>肺<hi rend="small">ニ</hi>開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c036L01" type="column" n="L01">益<hi rend="small">シ㆑</hi>脾<hi rend="small">ヲ</hi>散<hi rend="small">シ㆓</hi>風寒痰嗽<hi rend="small">ヲ㆒</hi>止<hi rend="small">ムル㆓</hi>嘔吐<hi rend="small">ヲ㆒</hi>之聖藥<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c036L02" type="column" n="L02">通<hi rend="small">ス㆓</hi>神明<hi rend="small">ニ㆒</hi>去<hi rend="small">ル㆓</hi>穢悪<hi rend="small">ヲ㆒</hi>無<hi rend="small">キ㆑</hi>病之人夜間<hi rend="small">ニ</hi>勿<hi rend="small">レ</hi></ab>
+<ab xml:id="c036L03" type="column" n="L03">食<hi rend="small">コト㆑</hi>蓋<hi rend="small">シ</hi>夜氣<hi rend="small">ハ</hi>宜<hi rend="small">㆑</hi>靜<hi rend="small">カナル</hi>薑<hi rend="small">ハ</hi>能<hi rend="small">ク</hi>動<hi rend="small">スル㆑</hi>氣<hi rend="small">ヲ</hi>故<hi rend="small">ナリ</hi>也</ab>
+<ab xml:id="c036L04" type="column" n="L04">右諸菜皆<hi rend="small">ナ</hi>地産陰物<hi rend="small">ニシテ</hi>所<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>養<hi rend="small">フ㆑</hi>陰<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c036L05" type="column" n="L05">固<hi rend="small">ニ</hi>宜<hi rend="small">ク㆑</hi>食<hi rend="small">フ㆑</hi>之丹溪<hi rend="small">カ</hi>云司<hi rend="small">ル㆓</hi>菜洩<hi rend="small">ヲ㆒</hi>者<hi rend="small">ハ</hi>菜<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c036L06" type="column" n="L06">也謂<hi rend="small">フハ㆓</hi>之<hi rend="small">ヲ</hi>蔬<hi rend="small">ト㆒</hi>有<hi rend="small">リ㆓</hi>疏通<hi rend="small">ノ</hi>之義<hi rend="small">㆒</hi>焉食<hi rend="small">スレハ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c036L07" type="column" n="L07">則腸胃宣暢<hi rend="small">シ</hi>而無<hi rend="small">シ㆓</hi>壅滯之患<hi rend="small">ヒ㆒</hi>先</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">儒<hi rend="small">ノ</hi>曰人常<hi rend="small">ニ</hi>咬<hi rend="small">ミ</hi>得<hi rend="small">レハ㆓</hi>菜根<hi rend="small">ヲ㆒</hi>則<hi rend="small">チ</hi>百事可<hi rend="small">ト</hi></ab>
+<ab xml:id="c037R02" type="column" n="R02">做<hi rend="small">ナス㆑</hi>故<hi rend="small">ニ</hi>食<hi rend="small">フハ㆑</hi>菜<hi rend="small">ヲ</hi>既<hi rend="small">ニ</hi>足<hi rend="small">リ㆓</hi>以<hi rend="small">テ</hi>養<hi rend="small">フニ㆑</hi>身<hi rend="small">ヲ㆒</hi>又所<hi rend="small">ノ</hi>以</ab>
+<ab xml:id="c037R03" type="column" n="R03">養<hi rend="small">フ㆑</hi>徳<hi rend="small">ヲ</hi>也</ab>
+<ab xml:id="c037R04" type="column" n="R04">果類</ab>
+<ab xml:id="c037R05" type="column" n="R05">藕</ab>
+<ab xml:id="c037R06" type="column" n="R06">藕<hi rend="small">ハスノ</hi>子<hi rend="small">ハ</hi>味甘<hi rend="small">ク</hi>平寒無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>熱渇煩悶<hi rend="small">ヲ㆒</hi>散<hi rend="small">シ㆑</hi>血<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c037R07" type="column" n="R07">生<hi rend="small">シ㆑</hi>肌<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>洩<hi rend="small">ヲ</hi>開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi>止<hi rend="small">ム㆑</hi>怒<hi rend="small">リヲ</hi>久<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>心歡<hi rend="small">フ</hi>與</ab>
+<ab xml:id="c037L01" type="column" n="L01">蜜<hi rend="small">㆑</hi>同<hi rend="small">ク</hi>食<hi rend="small">ハ</hi>令<hi rend="small">ム㆔</hi>腹<hi rend="small">ヲシ</hi>臟肥<hi rend="small">ヘテ</hi>不<hi rend="small">㆑</hi>生<hi rend="small">セ㆓</hi>諸蟲<hi rend="small">ヲ㆒</hi>白蓮<hi rend="small">ノ</hi></ab>
+<ab xml:id="c037L02" type="column" n="L02">者<hi rend="small">ノ</hi>尤<hi rend="small">モ</hi>佳<hi rend="small">シ</hi></ab>
+<ab xml:id="c037L03" type="column" n="L03">桃</ab>
+<ab xml:id="c037L04" type="column" n="L04">桃<hi rend="small">モヽハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">シ</hi>熱微毒<hi rend="small">アリ</hi>益<hi rend="small">シ㆑</hi>色<hi rend="small">ヲ</hi>辟<hi rend="small">サリ㆑</hi>邪<hi rend="small">ヲ</hi>發<hi rend="small">ス㆓</hi>丹石<hi rend="small">ノ</hi></ab>
+<ab xml:id="c037L05" type="column" n="L05">毒<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>中熱<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c037L06" type="column" n="L06">梨</ab>
+<ab xml:id="c037L07" type="column" n="L07">梨<hi rend="small">ナシハ</hi>味甘<hi rend="small">ク</hi>微<hi rend="small">シ</hi>酸<hi rend="small">シ</hi>氣寒主<hi rend="small">リ㆓</hi>熱嗽<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>疎<hi rend="small">シ㆑</hi>風<hi rend="small">ヲ</hi></ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">利<hi rend="small">シ㆓</hi>大小便<hi rend="small">ヲ㆒</hi>除<hi rend="small">キ㆓</hi>客熱<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>心煩<hi rend="small">ヲ㆒</hi>通<hi rend="small">ス㆓</hi>胃中<hi rend="small">ノ</hi></ab>
+<ab xml:id="c038R02" type="column" n="R02">痞塞熱結<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>寒中<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c038R03" type="column" n="R03">柿</ab>
+<ab xml:id="c038R04" type="column" n="R04">柿<hi rend="small">カキハ</hi>味甘<hi rend="small">ク</hi>氣寒無<hi rend="small">㆑</hi>毒屬<hi rend="small">ス㆑</hi>陰<hi rend="small">ニ</hi>主<hi rend="small">ル㆘</hi>通<hi rend="small">シ㆓</hi>耳鼻<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c038R05" type="column" n="R05">補<hi rend="small">ヒ㆑</hi>勞<hi rend="small">ヲ</hi>潤<hi rend="small">シ㆓</hi>心肺<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>澀<hi rend="small">シ㆑</hi>腸<hi rend="small">ヲ</hi>療<hi rend="small">シ㆓</hi>肺痿心</ab>
+<ab xml:id="c038R06" type="column" n="R06">熱<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆑</hi>嗽<hi rend="small">ヲ</hi>消<hi rend="small">シ㆑</hi>痰<hi rend="small">ヲ</hi>開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi>治<hi rend="small">スルヲ㆗</hi>吐血<hi rend="small">ヲ㆖</hi></ab>
+<ab xml:id="c038R07" type="column" n="R07">梅○白<hi rend="small">シロ</hi>梅</ab>
+<ab xml:id="c038L01" type="column" n="L01">梅<hi rend="small">ムメ</hi>實<hi rend="small">ハ</hi>味酸<hi rend="small">ク</hi>氣平無<hi rend="small">㆑</hi>毒生<hi rend="small">ニテ</hi>食<hi rend="small">ヘハ㆑</hi>之止<hi rend="small">ム㆑</hi>渇<hi rend="small">ヲ</hi>多</ab>
+<ab xml:id="c038L02" type="column" n="L02">食<hi rend="small">ヘハ</hi>損<hi rend="small">シ㆑</hi>齒<hi rend="small">ヲ</hi>傷<hi rend="small">ル㆑</hi>骨<hi rend="small">ヲ</hi>一<hi rend="small">ニ</hi>云利<hi rend="small">シ㆓</hi>筋骨<hi rend="small">ヲ㆒</hi>蝕<hi rend="small">㆓</hi>肺胃<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c038L03" type="column" n="L03">令<hi rend="small">ム㆔</hi>人<hi rend="small">ヲシ</hi>腫發<hi rend="small">セ㆓</hi>虚熱<hi rend="small">ヲ㆒</hi>白梅<hi rend="small">ムメホシハ</hi>鹽<hi rend="small">ニシ</hi>醃<hi rend="small">シテ</hi>暴<hi rend="small">シ㆑</hi>乾<hi rend="small">ス</hi>者<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c038L04" type="column" n="L04">書<hi rend="small">ニ</hi>曰若<hi rend="small">シ</hi>作<hi rend="small">ラハ㆓</hi>和羹<hi rend="small">ヲ㆒</hi>爾<hi rend="small">ヂ</hi>惟<hi rend="small">レ</hi>鹽梅<hi rend="small">エンハイ</hi>者<hi rend="small">ノ</hi>是<hi rend="small">レ</hi>也</ab>
+<ab xml:id="c038L05" type="column" n="L05">李</ab>
+<ab xml:id="c038L06" type="column" n="L06">李<hi rend="small">スモヽハ</hi>實味苦<hi rend="small">ク</hi>酸<hi rend="small">シ</hi>温平無<hi rend="small">㆑</hi>毒除<hi rend="small">キ㆓</hi>痼熱<hi rend="small">ヲ㆒</hi>調<hi rend="small">ヘ㆑</hi>中<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c038L07" type="column" n="L07">益<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多食<hi rend="small">㆒</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>虚熱<hi rend="small">セ㆒</hi></ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/38"/>
+<ab xml:id="c039R01" type="column" n="R01">石榴</ab>
+<ab xml:id="c039R02" type="column" n="R02">石榴<hi rend="small">ジヤクロハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">シ</hi>無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆑</hi>療<hi rend="small">スル㆓</hi>咽<hi rend="small">ノ</hi>燥渇<hi rend="small">ヲ㆒</hi>多食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c039R03" type="column" n="R03">損<hi rend="small">シ㆓</hi>人<hi rend="small">ノ</hi>肺<hi rend="small">ヲ㆒</hi>齒<hi rend="small">ヲ</hi>令<hi rend="small">ム㆑</hi>黒<hi rend="small">カラ</hi>酸<hi rend="small">キ</hi>者<hi rend="small">ハ</hi>止<hi rend="small">メ㆑</hi>痢<hi rend="small">ヲ</hi>澀<hi rend="small">シ㆑</hi>腸<hi rend="small">ヲ</hi>漏<hi rend="small">ス</hi></ab>
+<ab xml:id="c039R04" type="column" n="R04">精<hi rend="small">ヲ㆑</hi>甜<hi rend="small">キ</hi>者<hi rend="small">ハ</hi>理<hi rend="small">シ㆑</hi>乳<hi rend="small">ヲ</hi>壓<hi rend="small">ス㆓</hi>丹石<hi rend="small">ノ</hi>毒<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c039R05" type="column" n="R05">林檎<hi rend="small">即<hi rend="small">チ</hi>花紅<hi rend="small">ナリ</hi></hi></ab>
+<ab xml:id="c039R06" type="column" n="R06">林檎<hi rend="small">リンゴハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">ク</hi>温無毒發<hi rend="small">シ㆑</hi>熱<hi rend="small">ヲ</hi>澀<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>止<hi rend="small">ム㆓</hi>洩</ab>
+<ab xml:id="c039R07" type="column" n="R07">痢遺精霍亂肚痛<hi rend="small">ヲ㆒</hi>消<hi rend="small">シ㆑</hi>食<hi rend="small">ヲ</hi>止<hi rend="small">ム㆑</hi>渇<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c039L01" type="column" n="L01">令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>好<hi rend="small">ニシテ</hi>睡<hi rend="small">㆒</hi>發<hi rend="small">シ㆓</hi>冷疾<hi rend="small">ヲ㆒</hi>生<hi rend="small">シ㆓</hi>瘡疥<hi rend="small">ヲ㆒</hi>脉閉<hi rend="small">テ</hi>不</ab>
+<ab xml:id="c039L02" type="column" n="L02">行<hi rend="small">メクラ㆑</hi></ab>
+<ab xml:id="c039L03" type="column" n="L03">杏</ab>
+<ab xml:id="c039L04" type="column" n="L04">杏<hi rend="small">アンズハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">ク</hi>熱有<hi rend="small">㆑</hi>毒多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>傷<hi rend="small">リ㆓</hi>筋骨<hi rend="small">ヲ㆒</hi>損<hi rend="small">シ㆑</hi>神<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c039L05" type="column" n="L05">盲<hi rend="small">ス㆑</hi>目<hi rend="small">ヲ</hi>小兒尤<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食</ab>
+<ab xml:id="c039L06" type="column" n="L06">柑子</ab>
+<ab xml:id="c039L07" type="column" n="L07">柑子<hi rend="small">クネンホハ</hi>味甘<hi rend="small">ク</hi>大寒主<hi rend="small">ル㆘</hi>利<hi rend="small">シ㆓</hi>腸胃<hi rend="small">ノ</hi>中<hi rend="small">ノ</hi>毒熱<hi rend="small">ヲ㆒</hi>解<hi rend="small">シ㆓</hi></ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/39"/>
+<ab xml:id="c040R01" type="column" n="R01">丹石<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>暴渇<hi rend="small">ヲ㆒</hi>利<hi rend="small">スルヲ㆗</hi>小便<hi rend="small">ヲ㆖</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆔</hi>人<hi rend="small">ヲシ</hi>脾</ab>
+<ab xml:id="c040R02" type="column" n="R02">冷<hi rend="small">ヘテ</hi>發<hi rend="small">セ㆓</hi>痼癖大腸洩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c040R03" type="column" n="R03">橘</ab>
+<ab xml:id="c040R04" type="column" n="R04">橘<hi rend="small">ミカンハ</hi>氣味甘<hi rend="small">ク</hi>酸<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒甘<hi rend="small">キ</hi>者<hi rend="small">ハ</hi>潤<hi rend="small">シ㆑</hi>肺<hi rend="small">ヲ</hi>酸<hi rend="small">キ</hi>者<hi rend="small">ハ</hi></ab>
+<ab xml:id="c040R05" type="column" n="R05">聚<hi rend="small">㆑</hi>痰<hi rend="small">ヲ</hi>止<hi rend="small">メ㆓</hi>消渇<hi rend="small">ヲ㆒</hi>開<hi rend="small">キ㆑</hi>胃<hi rend="small">ヲ</hi>除<hi rend="small">ク㆓</hi>胸中<hi rend="small">ノ</hi>膈氣<hi rend="small">㆒</hi>皮<hi rend="small">ハ</hi></ab>
+<ab xml:id="c040R06" type="column" n="R06">味辛<hi rend="small">ク</hi>苦<hi rend="small">シ</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">㆓</hi>胸中<hi rend="small">ノ</hi>痰熱逆氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c040R07" type="column" n="R07">利<hi rend="small">シ㆓</hi>水穀<hi rend="small">ヲ㆒</hi>除<hi rend="small">キ㆓</hi>膈間<hi rend="small">ノ</hi>痰<hi rend="small">ヲ㆒</hi>導<hi rend="small">キ㆓</hi>滯氣<hi rend="small">ヲ㆒</hi>止<hi rend="small">ム㆓</hi>嘔欬</ab>
+<ab xml:id="c040L01" type="column" n="L01">吐逆霍亂洩瀉<hi rend="small">ヲ㆒</hi>久<hi rend="small">ク</hi>服<hi rend="small">スレハ</hi>去<hi rend="small">リ㆑</hi>臭<hi rend="small">ヲ</hi>下<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>通<hi rend="small">シ</hi></ab>
+<ab xml:id="c040L02" type="column" n="L02">神<hi rend="small">ニ㆑</hi>去<hi rend="small">リ㆓</hi>寸白<hi rend="small">ヲ㆒</hi>理<hi rend="small">ス㆓</hi>肺氣<hi rend="small">ヲ㆒</hi>乳腫痛及<hi rend="small">ヒ</hi>脇癰<hi rend="small">ノ</hi></ab>
+<ab xml:id="c040L03" type="column" n="L03">藥中<hi rend="small">ニ</hi>用<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>行<hi rend="small">ラス㆑</hi>經<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c040L04" type="column" n="L04">柚</ab>
+<ab xml:id="c040L05" type="column" n="L05">柚<hi rend="small">ユ</hi>橘<hi rend="small">ノ</hi>類去<hi rend="small">㆓</hi>胃<hi rend="small">ノ</hi>中<hi rend="small">ノ</hi>悪氣<hi rend="small">ヲ㆒</hi>消<hi rend="small">㆑</hi>食<hi rend="small">ヲ</hi>去<hi rend="small">㆓</hi>腸胃<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c040L06" type="column" n="L06">栗</ab>
+<ab xml:id="c040L07" type="column" n="L07">栗<hi rend="small">クリハ</hi>味鹹<hi rend="small">ク</hi>氣平温無<hi rend="small">㆑</hi>毒主<hi rend="small">㆘</hi>益<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>厚<hi rend="small">シ㆑</hi>腸胃<hi rend="small">ヲ</hi></ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/40"/>
+<ab xml:id="c041R01" type="column" n="R01">補<hi rend="small">ヒ㆓</hi>腎氣腰脚無<hi rend="small">キヲ㆑</hi>力<hi rend="small">㆒</hi>破<hi rend="small">ワリ㆗</hi>痃癖<hi rend="small">ヲ</hi>治<hi rend="small">シ㆖</hi>血<hi rend="small">ヲ</hi>大<hi rend="small">ニ</hi></ab>
+<ab xml:id="c041R02" type="column" n="R02">效<hi rend="small">シルシアリ</hi>生<hi rend="small">ナレハ</hi>則發<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>熟<hi rend="small">スレハ</hi>則滯<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>或<hi rend="small">ハ</hi>日<hi rend="small">ニ</hi>暴<hi rend="small">シ</hi>乾<hi rend="small">シ</hi></ab>
+<ab xml:id="c041R03" type="column" n="R03">或<hi rend="small">ハ</hi>灰火<hi rend="small">ノ</hi>中<hi rend="small">ニシテ</hi>煨<hi rend="small">リ</hi>令<hi rend="small">㆓</hi>汁<hi rend="small">ヲ</hi>出<hi rend="small">サ㆒</hi>或<hi rend="small">ハ</hi>以<hi rend="small">テ㆓</hi>潤砂<hi rend="small">ヲ㆒</hi>藏<hi rend="small">ヲサメ</hi></ab>
+<ab xml:id="c041R04" type="column" n="R04">之<hi rend="small">ヲ㆑</hi>或<hi rend="small">ハ</hi>袋<hi rend="small">ロニ</hi>盛<hi rend="small">リアテヽ</hi>當<hi rend="small">㆓</hi>風<hi rend="small">ニ㆒</hi>懸<hi rend="small">レハ㆑</hi>之<hi rend="small">ヲ</hi>茲<hi rend="small">ニ</hi>令<hi rend="small">ム㆑</hi>去<hi rend="small">ラ㆓</hi>其<hi rend="small">ノ</hi>木</ab>
+<ab xml:id="c041R05" type="column" n="R05">氣<hi rend="small">ヲ㆒</hi>食<hi rend="small">テ㆑</hi>之良<hi rend="small">シ</hi>此<hi rend="small">レ</hi>乃<hi rend="small">チ</hi>果中<hi rend="small">ノ</hi>最<hi rend="small">モ</hi>有<hi rend="small">ル㆑</hi>益者<hi rend="small">ナリ</hi>小</ab>
+<ab xml:id="c041R06" type="column" n="R06">兒不<hi rend="small">㆑</hi>宜<hi rend="small">ク㆓</hi>多<hi rend="small">ク</hi>食<hi rend="small">㆒</hi>難<hi rend="small">シ㆑</hi>化<hi rend="small">シ</hi>患<hi rend="small">ル㆓</hi>風水病<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>不</ab>
+<ab xml:id="c041R07" type="column" n="R07">宜<hi rend="small">㆑</hi>食<hi rend="small">㆑</hi>以<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>味<hi rend="small">ノ</hi>鹹<hi rend="small">ヲ㆒</hi>也戒<hi rend="small">メヨ㆑</hi>之</ab>
+<ab xml:id="c041L01" type="column" n="L01">棗</ab>
+<ab xml:id="c041L02" type="column" n="L02">棗<hi rend="small">ナツメハ</hi>生<hi rend="small">ナル</hi>者<hi rend="small">ノハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>寒熱</ab>
+<ab xml:id="c041L03" type="column" n="L03">腹脹<hi rend="small">セ㆒</hi>滑<hi rend="small">カナリ㆑</hi>腸<hi rend="small">ヲ</hi>難<hi rend="small">シ㆑</hi>化<hi rend="small">シ</hi>羸瘦<hi rend="small">ノ</hi>人尤<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>食</ab>
+<ab xml:id="c041L04" type="column" n="L04">熟<hi rend="small">スル</hi>者<hi rend="small">ノハ</hi>味甘<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆓</hi>心腹<hi rend="small">ノ</hi>邪氣<hi rend="small">ヲ㆒</hi>安<hi rend="small">シ</hi></ab>
+<ab xml:id="c041L05" type="column" n="L05">中<hi rend="small">ヲ㆑</hi>補<hi rend="small">ヒ㆑</hi>虚<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>養<hi rend="small">フ㆑</hi>脾<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c041L06" type="column" n="L06">葡萄</ab>
+<ab xml:id="c041L07" type="column" n="L07">葡萄<hi rend="small">ブダウハ</hi>味甘<hi rend="small">ク</hi>平無<hi rend="small">㆑</hi>毒有<hi rend="small">リ㆓</hi>黄白黒<hi rend="small">ノ</hi>三種<hi rend="small">㆒</hi>此<hi rend="small">ノ</hi></ab>
+<pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/41"/>
+<ab xml:id="c042R01" type="column" n="R01">果甘<hi rend="small">ニテ</hi>而不<hi rend="small">㆑</hi>甜<hi rend="small">カラ</hi>酸<hi rend="small">ニシテ</hi>而不<hi rend="small">㆑</hi>酢<hi rend="small">カラ</hi>冷<hi rend="small">ニシ</hi>而不<hi rend="small">㆑</hi>寒<hi rend="small">カラ</hi></ab>
+<ab xml:id="c042R02" type="column" n="R02">主<hi rend="small">ル㆓</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>倍<hi rend="small">スルヲ㆑</hi>力<hi rend="small">ヲ㆒</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>肥健<hi rend="small">ナラ㆒</hi>東南<hi rend="small">ノ</hi>人食<hi rend="small">フコト</hi></ab>
+<ab xml:id="c042R03" type="column" n="R03">多<hi rend="small">ケレハ</hi>則病<hi rend="small">ム㆑</hi>熱<hi rend="small">ヲ</hi>矣</ab>
+<ab xml:id="c042R04" type="column" n="R04">榛子</ab>
+<ab xml:id="c042R05" type="column" n="R05">榛子<hi rend="small">ハシハミハ</hi>味甘平無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆒</hi>益<hi rend="small">シ㆑</hi>氣力<hi rend="small">ヲ</hi>寛<hi rend="small">シ㆑</hi>腸胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c042R06" type="column" n="R06">健行<hi rend="small">キナラシメ㆒</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>不<hi rend="small">㆑</hi>餓開<hi rend="small">カ㆑</hi>胃<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c042R07" type="column" n="R07">木瓜</ab>
+<ab xml:id="c042L01" type="column" n="L01">木瓜<hi rend="small">ボケハ</hi>味酸<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>淫痺脚氣霍亂</ab>
+<ab xml:id="c042L02" type="column" n="L02">吐下轉筋不<hi rend="small">ルヲ㆑</hi>止<hi rend="small">マ㆒</hi></ab>
+<ab xml:id="c042L03" type="column" n="L03">覆盆子<hi rend="small">即<hi rend="small">チ</hi>苺也</hi></ab>
+<ab xml:id="c042L04" type="column" n="L04">覆盆子<hi rend="small">イチゴハ</hi>味甘酸<hi rend="small">シ</hi>氣平微熱無<hi rend="small">㆑</hi>毒一名<hi rend="small">ハ</hi></ab>
+<ab xml:id="c042L05" type="column" n="L05">蓬蘽<hi rend="small">ス</hi>先熟<hi rend="small">シ</hi>老<hi rend="small">タル</hi>時紅熟<hi rend="small">ス</hi>於<hi rend="small">テ㆑</hi>地<hi rend="small">ニ</hi>中空<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>名<hi rend="small">ク㆓</hi></ab>
+<ab xml:id="c042L06" type="column" n="L06">懸鉤<hi rend="small">ト㆒</hi>毎<hi rend="small">ニ</hi>中<hi rend="small">ニ</hi>實<hi rend="small">ミ</hi>極<hi rend="small">メテ</hi>紅<hi rend="small">ナル</hi>者<hi rend="small">ヲ</hi>名<hi rend="small">ク㆓</hi>蛇殘苺<hi rend="small">ト㆒</hi>不<hi rend="small">㆑</hi>可</ab>
+<ab xml:id="c042L07" type="column" n="L07">食<hi rend="small">㆑</hi>樹<hi rend="small">ニ</hi>生<hi rend="small">スル</hi>者<hi rend="small">ヲ</hi>名<hi rend="small">㆓</hi>樹苺<hi rend="small">ト㆒</hi>乾<hi rend="small">メ㆑</hi>之<hi rend="small">ヲ</hi>名<hi rend="small">㆓</hi>覆盆子<hi rend="small">ト㆒</hi></ab>
+<pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/42"/>
+<ab xml:id="c043R01" type="column" n="R01">秋熟<hi rend="small">クシテ</hi>汎<hi rend="small">㆑</hi>輕<hi rend="small">ミツニ</hi>多<hi rend="small">キノイハラ㆑</hi>刺名<hi rend="small">㆓</hi>汎鉤子<hi rend="small">ト㆒</hi>主<hi rend="small">ル㆓</hi>輕<hi rend="small">クシ㆑</hi>身<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c043R02" type="column" n="R02">益<hi rend="small">スルヲ㆑</hi>氣<hi rend="small">ヲ㆒</hi>能<hi rend="small">ク</hi>縮<hi rend="small">ム㆓</hi>小便<hi rend="small">ヲ㆒</hi>令<hi rend="small">㆓</hi>髪<hi rend="small">ヲシ</hi>不<hi rend="small">㆑</hi>白<hi rend="small">カラ㆒</hi>五月<hi rend="small">ニ</hi>採<hi rend="small">レ</hi></ab>
+<ab xml:id="c043R03" type="column" n="R03">之<hi rend="small">㆑</hi>失<hi rend="small">スルキハ㆑</hi>採<hi rend="small">ルヲ</hi>則枝<hi rend="small">ニ</hi>就<hi rend="small">テ</hi>生<hi rend="small">ス㆑</hi>蟲<hi rend="small">ヲ</hi>製<hi rend="small">シ</hi>爲<hi rend="small">シ㆓</hi>蜜餞<hi rend="small">ト㆒</hi>尤<hi rend="small">モ</hi></ab>
+<ab xml:id="c043R04" type="column" n="R04">美<hi rend="small">シ</hi></ab>
+<ab xml:id="c043R05" type="column" n="R05">桑椹</ab>
+<ab xml:id="c043R06" type="column" n="R06">桑椹<hi rend="small">クワノミハ</hi>味甘<hi rend="small">ク</hi>寒主<hi rend="small">ル㆓</hi>消渇<hi rend="small">ヲ㆒</hi>或<hi rend="small">ハ</hi>暴<hi rend="small">シ</hi>乾<hi rend="small">シ</hi>和<hi rend="small">シ㆑</hi>蜜<hi rend="small">ニ</hi>食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c043R07" type="column" n="R07">之<hi rend="small">ヲ㆑</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>聰明<hi rend="small">ナラ㆒</hi>安<hi rend="small">シ㆑</hi>神<hi rend="small">ヲ</hi>定<hi rend="small">ム㆑</hi>魄<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>與<hi rend="small">ヘテ㆑</hi>小</ab>
+<ab xml:id="c043L01" type="column" n="L01">兒<hi rend="small">ニ</hi>食<hi rend="small">シム㆒</hi>令<hi rend="small">㆓</hi>心<hi rend="small">ヲシ</hi>寒<hi rend="small">セ㆒</hi></ab>
+<ab xml:id="c043L02" type="column" n="L02">龍眼<hi rend="small">一<hi rend="small">ニハ</hi>名<hi rend="small">ク㆓</hi>圓眼<hi rend="small">ト㆒</hi>｜又號<hi rend="small">ス㆓</hi>側生<hi rend="small">ト㆒</hi></hi></ab>
+<ab xml:id="c043L03" type="column" n="L03">龍眼<hi rend="small">ハ</hi>味甘平無<hi rend="small">シ㆑</hi>毒主<hi rend="small">リ㆓</hi>五臟<hi rend="small">ノ</hi>邪氣<hi rend="small">ヲ㆒</hi>安<hi rend="small">シ㆑</hi>志<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c043L04" type="column" n="L04">厭<hi rend="small">ス㆑</hi>食<hi rend="small">ヲ</hi>除<hi rend="small">㆓</hi>蠱毒<hi rend="small">ヲ㆒</hi>去<hi rend="small">㆓</hi>三蟲<hi rend="small">ヲ㆒</hi>久服<hi rend="small">スレハ</hi>強<hi rend="small">シ㆑</hi>魂<hi rend="small">ヲ</hi>聰</ab>
+<ab xml:id="c043L05" type="column" n="L05">明<hi rend="small">ニ</hi>輕<hi rend="small">ス㆑</hi>身<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>老通<hi rend="small">㆓</hi>神明<hi rend="small">ニ㆒</hi>開<hi rend="small">㆑</hi>胃<hi rend="small">ヲ</hi>益<hi rend="small">㆑</hi>脾<hi rend="small">ヲ</hi>補<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c043L06" type="column" n="L06">虚<hi rend="small">ヲ㆑</hi>長<hi rend="small">ス㆑</hi>智<hi rend="small">ヲ</hi>生者沸湯<hi rend="small">ニ</hi>瀹<hi rend="small">シ</hi>過<hi rend="small">シ</hi>食<hi rend="small">スヘシ</hi>不<hi rend="small">㆑</hi>動<hi rend="small">㆑</hi>脾<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c043L07" type="column" n="L07">榧子</ab>
+<pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/43"/>
+<ab xml:id="c044R01" type="column" n="R01">榧子<hi rend="small">カヤハ</hi>味甘<hi rend="small">ク</hi>無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>五痔<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi>三蟲及蠱</ab>
+<ab xml:id="c044R02" type="column" n="R02">毒鬼疰<hi rend="small">ヲ㆒</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>能<hi rend="small">ク</hi>食<hi rend="small">セ㆒</hi>消<hi rend="small">シ㆑</hi>穀<hi rend="small">ヲ</hi>助<hi rend="small">ケ㆓</hi>筋骨<hi rend="small">ヲ㆒</hi>行<hi rend="small">メクラシ㆓</hi></ab>
+<ab xml:id="c044R03" type="column" n="R03">榮衛<hi rend="small">ヲ㆒</hi>明<hi rend="small">ニシ㆑</hi>目<hi rend="small">ヲ</hi>輕<hi rend="small">ス㆑</hi>身<hi rend="small">ヲ</hi>有<hi rend="small">レ㆘</hi>患<hi rend="small">ル㆓</hi>寸白蟲<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>食<hi rend="small">フ㆖</hi></ab>
+<ab xml:id="c044R04" type="column" n="R04">之<hi rend="small">ヲ㆑</hi>化<hi rend="small">シ㆑</hi>蟲<hi rend="small">ヲ</hi>爲<hi rend="small">㆑</hi>水<hi rend="small">ト</hi>有<hi rend="small">ル㆓</hi>蟲積<hi rend="small">㆒</hi>者<hi rend="small">ノ</hi>宜<hi rend="small">ク㆑</hi>食<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>蘇</ab>
+<ab xml:id="c044R05" type="column" n="R05">東坡<hi rend="small">カ</hi>詩<hi rend="small">ニ</hi>云驅<hi rend="small">コト㆓</hi>除三彭蟲<hi rend="small">ヲ㆒</hi>已<hi rend="small">ニイヤス㆓</hi>我<hi rend="small">カ</hi>心腹<hi rend="small">ノ</hi></ab>
+<ab xml:id="c044R06" type="column" n="R06">疾<hi rend="small">ヲ㆒</hi>是<hi rend="small">レナリ</hi>矣連<hi rend="small">ツラネテ</hi>殻<hi rend="small">カラヲ</hi>食<hi rend="small">ヘハ</hi>消<hi rend="small">ス㆑</hi>痰<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c044R07" type="column" n="R07">銀杏<hi rend="small">一<hi rend="small">トモニ</hi>名<hi rend="small">ハ</hi>白果一名<hi rend="small">ハ</hi>鴨脚子</hi></ab>
+<ab xml:id="c044L01" type="column" n="L01">銀杏<hi rend="small">イチヤウハ</hi>味<hi rend="small">ヒ</hi>甘苦平澀有<hi rend="small">㆓</hi>小毒<hi rend="small">㆒</hi>熟<hi rend="small">シ</hi>食<hi rend="small">スレハ</hi>益<hi rend="small">㆑</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c044L02" type="column" n="L02">温<hi rend="small">㆑</hi>肺<hi rend="small">ヲ</hi>益<hi rend="small">㆑</hi>氣<hi rend="small">ヲ</hi>定<hi rend="small">メ㆓</hi>喘嗽<hi rend="small">ヲ㆒</hi>縮<hi rend="small">㆓</hi>小便<hi rend="small">ヲ㆒</hi>止<hi rend="small">ム㆓</hi>白濁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c044L03" type="column" n="L03">生食<hi rend="small">スレハ</hi>降<hi rend="small">㆑</hi>痰<hi rend="small">ヲ</hi>消<hi rend="small">㆑</hi>毒<hi rend="small">ヲ</hi>殺<hi rend="small">ス㆑</hi>蟲<hi rend="small">ヲ</hi>昔<hi rend="small">シ</hi>有<hi rend="small">㆓</hi>飢者<hi rend="small">ノ㆒</hi>以<hi rend="small">㆓</hi></ab>
+<ab xml:id="c044L04" type="column" n="L04">白果<hi rend="small">ヲ㆒</hi>代<hi rend="small">テ㆑</hi>飯<hi rend="small">ニ</hi>食<hi rend="small">ヒ</hi>飽次<hi rend="small">ノ</hi>日皆死<hi rend="small">ス</hi>也三元</ab>
+<ab xml:id="c044L05" type="column" n="L05">延壽書亦云<hi rend="small">ク</hi>白果食<hi rend="small">フコト</hi>満<hi rend="small">ル㆓</hi>千箇<hi rend="small">㆒</hi>者<hi rend="small">ハ</hi>死<hi rend="small">ス</hi></ab>
+<ab xml:id="c044L06" type="column" n="L06">小兒尤<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多食<hi rend="small">㆒</hi>多食<hi rend="small">ヘハ</hi>立<hi rend="small">トコロニ</hi>死<hi rend="small">ス</hi></ab>
+<ab xml:id="c044L07" type="column" n="L07">楊梅</ab>
+<pb n="045" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/44"/>
+<ab xml:id="c045R01" type="column" n="R01">楊梅<hi rend="small">ヤマモヽハ</hi>味酸<hi rend="small">シ</hi>温無<hi rend="small">㆑</hi>毒去<hi rend="small">リ㆑</hi>痰<hi rend="small">ヲ</hi>去<hi rend="small">リ㆑</hi>嘔<hi rend="small">ヲ</hi>和<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c045R02" type="column" n="R02">除<hi rend="small">キ㆓</hi>煩悶悪氣<hi rend="small">ヲ㆒</hi>甚<hi rend="small">タ</hi>能<hi rend="small">ク</hi>止<hi rend="small">ム㆑</hi>痢<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi></ab>
+<ab xml:id="c045R03" type="column" n="R03">發熱<hi rend="small">セ㆒</hi>亦能<hi rend="small">ク</hi>損<hi rend="small">ス㆓</hi>齒及筋骨<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c045R04" type="column" n="R04">胡桃</ab>
+<ab xml:id="c045R05" type="column" n="R05">胡桃<hi rend="small">クルミハ</hi>味甘<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>肥健<hi rend="small">ニシ㆒</hi>潤</ab>
+<ab xml:id="c045R06" type="column" n="R06">肌<hi rend="small">ヲ㆑</hi>黒<hi rend="small">シ㆑</hi>髪<hi rend="small">ヲ</hi>補<hi rend="small">㆓</hi>下元<hi rend="small">ヲ㆒</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>利<hi rend="small">シ㆓</hi>小便<hi rend="small">ヲ㆒</hi>動<hi rend="small">シ㆑</hi>風<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c045R07" type="column" n="R07">生<hi rend="small">シ㆑</hi>痰<hi rend="small">ヲ</hi>助<hi rend="small">ク㆓</hi>腎火<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c045L01" type="column" n="L01">烏芋<hi rend="small">性能<hi rend="small">ク</hi>制<hi rend="small">スル㆑</hi>銅<hi rend="small">ヲ</hi>故<hi rend="small">ニ</hi>周｜禮<hi rend="small">ニ</hi>鳧氏爲<hi rend="small">㆑</hi>鐘<hi rend="small">ヲ</hi></hi></ab>
+<ab xml:id="c045L02" type="column" n="L02">烏芋<hi rend="small">クロクハイ</hi>一名<hi rend="small">ハ</hi>烏芋味苦<hi rend="small">ク</hi>甘<hi rend="small">シ</hi>微寒無<hi rend="small">シ㆑</hi>毒主<hi rend="small">㆓</hi></ab>
+<ab xml:id="c045L03" type="column" n="L03">消渇痺熱<hi rend="small">ヲ㆒</hi>温<hi rend="small">メ㆑</hi>中<hi rend="small">ヲ</hi>益<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>作<hi rend="small">シ㆑</hi>粉<hi rend="small">ト</hi>食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>厚<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c045L04" type="column" n="L04">人<hi rend="small">ノ</hi>腸胃<hi rend="small">ヲ㆒</hi>不<hi rend="small">㆑</hi>饑<hi rend="small">ヘ</hi></ab>
+<ab xml:id="c045L05" type="column" n="L05">茨菰</ab>
+<ab xml:id="c045L06" type="column" n="L06">茨菰<hi rend="small">シロクワイハ</hi>味苦<hi rend="small">ク</hi>甘<hi rend="small">シ</hi>冷多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆔</hi>人<hi rend="small">ヲシ</hi>患<hi rend="small">ヘ㆓</hi>脚氣癰</ab>
+<ab xml:id="c045L07" type="column" n="L07">瘡<hi rend="small">ヲ㆒</hi>損<hi rend="small">シ㆑</hi>齒<hi rend="small">ヲ</hi>失<hi rend="small">シ㆓</hi>顔色<hi rend="small">ヲ㆒</hi>皮肉乾燥<hi rend="small">ス</hi>卒<hi rend="small">ニ</hi>食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<pb n="046" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/45"/>
+<ab xml:id="c046R01" type="column" n="R01">令<hi rend="small">㆓</hi>人<hi rend="small">ヲシメ</hi>吐<hi rend="small">ハカ㆑</hi>水<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046R02" type="column" n="R02">枇杷</ab>
+<ab xml:id="c046R03" type="column" n="R03">枇杷<hi rend="small">ヒワハ</hi>味甘<hi rend="small">ク</hi>酸<hi rend="small">シ</hi>寒無<hi rend="small">㆑</hi>毒利<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>潤<hi rend="small">㆑</hi>肺<hi rend="small">ヲ</hi>下<hi rend="small">シ</hi></ab>
+<ab xml:id="c046R04" type="column" n="R04">氣<hi rend="small">ヲ㆑</hi>止<hi rend="small">メ㆑</hi>嘔<hi rend="small">ヲ</hi>止<hi rend="small">ム㆑</hi>渇<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>發<hi rend="small">ス㆓</hi>痰熱<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046R05" type="column" n="R05">枳椇<hi rend="small">音止矩一名<hi rend="small">ハ</hi>木｜蠻一名雞距子</hi></ab>
+<ab xml:id="c046R06" type="column" n="R06">枳椇<hi rend="small">ケンホナシハ</hi>味<hi rend="small">ヒ</hi>甘平無<hi rend="small">㆑</hi>毒主<hi rend="small">㆓</hi>頭風小腹<hi rend="small">ノ</hi>拘急<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046R07" type="column" n="R07">止<hi rend="small">㆑</hi>渇<hi rend="small">ヲ</hi>除<hi rend="small">キ㆑</hi>煩<hi rend="small">ヲ</hi>去<hi rend="small">㆓</hi>膈上<hi rend="small">ノ</hi>熱<hi rend="small">ヲ㆒</hi>潤<hi rend="small">㆓</hi>五臟<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス㆓</hi>大</ab>
+<ab xml:id="c046L01" type="column" n="L01">小便<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046L02" type="column" n="L02">右諸果皆<hi rend="small">ナ</hi>地産陰物<hi rend="small">ナリ</hi>雖<hi rend="small">モ㆔</hi>各々有<hi rend="small">リト㆓</hi>陰</ab>
+<ab xml:id="c046L03" type="column" n="L03">陽寒熱<hi rend="small">ノ</hi>之分<hi rend="small">㆒</hi>大率<hi rend="small">ヘテ</hi>言<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>陰物<hi rend="small">ハ</hi>所<hi rend="small">ノ</hi></ab>
+<ab xml:id="c046L04" type="column" n="L04">以<hi rend="small">ナリ</hi>養<hi rend="small">フ㆓</hi>陰<hi rend="small">ヲ㆒</hi>人<hi rend="small">ノ</hi>病多<hi rend="small">ク</hi>屬<hi rend="small">セハ㆓</hi>陰虚<hi rend="small">ニ㆒</hi>宜<hi rend="small">ク㆑</hi>食<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c046L05" type="column" n="L05">然<hi rend="small">モ</hi>果實<hi rend="small">ノ</hi>之脆軟生冷<hi rend="small">ナルハ</hi>或<hi rend="small">ハ</hi>成<hi rend="small">シ㆓</hi>湿熱<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046L06" type="column" n="L06">硬燥<hi rend="small">ナルハ</hi>難<hi rend="small">ク㆑</hi>化<hi rend="small">シ</hi>而成<hi rend="small">ス㆓</hi>積聚<hi rend="small">ト㆒</hi>小兒<hi rend="small">ニ</hi>尤<hi rend="small">モ</hi>忌<hi rend="small">ム</hi></ab>
+<ab xml:id="c046L07" type="column" n="L07">故<hi rend="small">ニ</hi>火熟<hi rend="small">ハ</hi>先<hi rend="small">ニシ㆓</hi>君子<hi rend="small">ニ㆒</hi>果熟<hi rend="small">ハ</hi>後<hi rend="small">レリ㆓</hi>君子<hi rend="small">ニ㆒</hi>之</ab>
+<pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/46"/>
+<ab xml:id="c047R01" type="column" n="R01">説古人致<hi rend="small">ム㆑</hi>謹<hi rend="small">ヲ</hi>良<hi rend="small">ニ</hi>有<hi rend="small">リ㆑</hi>以<hi rend="small">ヘ</hi>也</ab>
+<ab xml:id="c047R02" type="column" n="R02">味類</ab>
+<ab xml:id="c047R03" type="column" n="R03">鹽</ab>
+<ab xml:id="c047R04" type="column" n="R04">鹽<hi rend="small">シホハ</hi>味鹹<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">㆑</hi>殺<hi rend="small">ス㆓</hi>鬼蠱邪疰毒<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c047R05" type="column" n="R05">下部<hi rend="small">ノ</hi>慝瘡吐<hi rend="small">シ㆓</hi>胸中<hi rend="small">ノ</hi>痰癖<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>心腹<hi rend="small">ノ</hi>卒</ab>
+<ab xml:id="c047R06" type="column" n="R06">痛<hi rend="small">ヲ㆒</hi>堅<hi rend="small">㆓</hi>利<hi rend="small">シ</hi>牙齒<hi rend="small">ヲ㆒</hi>止<hi rend="small">ム㆓</hi>齒縫<hi rend="small">ノ</hi>出血<hi rend="small">ヲ㆒</hi>長<hi rend="small">シ㆑</hi>肉<hi rend="small">ヲ</hi>補<hi rend="small">ヒ㆓</hi></ab>
+<ab xml:id="c047R07" type="column" n="R07">皮膚<hi rend="small">ヲ㆒</hi>通<hi rend="small">シ㆓</hi>大小便<hi rend="small">ヲ㆒</hi>療<hi rend="small">シ㆓</hi>疝氣<hi rend="small">ヲ㆒</hi>滋<hi rend="small">ス㆓</hi>五味<hi rend="small">ヲ㆒</hi>空</ab>
+<ab xml:id="c047L01" type="column" n="L01">心揩<hi rend="small">テ㆑</hi>齒<hi rend="small">ヲ</hi>吐<hi rend="small">キ㆑</hi>水<hi rend="small">ヲ</hi>洗<hi rend="small">ヘハ㆑</hi>目<hi rend="small">ヲ</hi>夜<hi rend="small">ル</hi>見<hi rend="small">ル㆓</hi>小字<hi rend="small">ヲ㆒</hi>解<hi rend="small">シ㆑</hi>毒<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c047L02" type="column" n="L02">涼<hi rend="small">㆑</hi>血<hi rend="small">ヲ</hi>潤<hi rend="small">㆑</hi>燥<hi rend="small">ヲ</hi>定<hi rend="small">㆑</hi>痛<hi rend="small">ヲ</hi>止<hi rend="small">ム㆑</hi>癢<hi rend="small">ヲ</hi>○三元延壽</ab>
+<ab xml:id="c047L03" type="column" n="L03">書<hi rend="small">ニ</hi>云鹹<hi rend="small">ハ</hi>多<hi rend="small">ク</hi>傷<hi rend="small">ル㆓</hi>心血<hi rend="small">ヲ㆒</hi>凝泣<hi rend="small">メ</hi>而變<hi rend="small">ス㆑</hi>色<hi rend="small">ヲ</hi>故<hi rend="small">ニ</hi></ab>
+<ab xml:id="c047L04" type="column" n="L04">冬七十二日省<hi rend="small">テ㆑</hi>鹹<hi rend="small">ヲ</hi>増<hi rend="small">㆑</hi>苦<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>養<hi rend="small">フ㆓</hi>心氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c047L05" type="column" n="L05">病<hi rend="small">ム㆓</hi>咳及<hi rend="small">ヒ</hi>水氣<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ</hi>全<hi rend="small">ク</hi>宜<hi rend="small">ク㆑</hi>禁<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>晉<hi rend="small">ノ</hi>桃源<hi rend="small">ニ</hi></ab>
+<ab xml:id="c047L06" type="column" n="L06">避<hi rend="small">ル㆓</hi>世<hi rend="small">ヲ㆒</hi>之人鹽味不<hi rend="small">ルナリ㆑</hi>通多壽後<hi rend="small">チ</hi>五味</ab>
+<ab xml:id="c047L07" type="column" n="L07">通<hi rend="small">ク</hi>而壽嗇矣</ab>
+<pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/47"/>
+<ab xml:id="c048R01" type="column" n="R01">醬</ab>
+<ab xml:id="c048R02" type="column" n="R02">醬<hi rend="small">ミソハ</hi>味酸<hi rend="small">ク</hi>鹹<hi rend="small">シ</hi>氣汁利除<hi rend="small">キ㆑</hi>熱<hi rend="small">ヲ</hi>止<hi rend="small">ム㆓</hi>煩滿<hi rend="small">ヲ㆒</hi>純豆<hi rend="small">ノ</hi></ab>
+<ab xml:id="c048R03" type="column" n="R03">者<hi rend="small">ノ</hi>佳<hi rend="small">シ</hi>豆麴合<hi rend="small">セ</hi>作<hi rend="small">ル</hi>者<hi rend="small">ノハ</hi>次<hi rend="small">ク㆑</hi>之<hi rend="small">ニ</hi></ab>
+<ab xml:id="c048R04" type="column" n="R04">胡椒<hi rend="small">出<hi rend="small">ヅ㆓</hi>摩伽陀國<hi rend="small">ニ㆒</hi>｜呼<hi rend="small">テ</hi>爲<hi rend="small">ス㆓</hi>昧履<hi rend="small">ト㆒</hi></hi></ab>
+<ab xml:id="c048R05" type="column" n="R05">胡椒<hi rend="small">コセウ</hi>一名<hi rend="small">ハ</hi>澄茄生<hi rend="small">ス㆓</hi>海南<hi rend="small">ノ</hi>諸國<hi rend="small">ニ㆒</hi>向<hi rend="small">フ㆑</hi>陰<hi rend="small">ニ</hi>者<hi rend="small">ノハ</hi></ab>
+<ab xml:id="c048R06" type="column" n="R06">澄茄向<hi rend="small">フ㆑</hi>陽<hi rend="small">ニ</hi>者<hi rend="small">ノハ</hi>胡椒<hi rend="small">ナリ</hi>也味辛<hi rend="small">ク</hi>大温有</ab>
+<ab xml:id="c048R07" type="column" n="R07">毒<hi rend="small">㆑</hi>主<hi rend="small">ル㆘</hi>下<hi rend="small">㆑</hi>氣温<hi rend="small">㆑</hi>中<hi rend="small">ヲ</hi>去<hi rend="small">㆓</hi>寒痰<hi rend="small">㆒</hi>消<hi rend="small">㆓</hi>宿食<hi rend="small">ヲ㆒</hi>止<hi rend="small">ムルヲ㆗</hi></ab>
+<ab xml:id="c048L01" type="column" n="L01">霍亂心腹冷痛<hi rend="small">ヲ㆖</hi>味甚<hi rend="small">タ</hi>辛辣<hi rend="small">ニシ</hi>快<hi rend="small">フ㆑</hi>膈<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi></ab>
+<ab xml:id="c048L02" type="column" n="L02">服<hi rend="small">スレハ</hi>傷<hi rend="small">ル㆓</hi>脾胃肺氣<hi rend="small">ヲ㆒</hi>積久<hi rend="small">シ</hi>成<hi rend="small">ル㆑</hi>病<hi rend="small">ト</hi></ab>
+<ab xml:id="c048L03" type="column" n="L03">蜀椒<hi rend="small">出<hi rend="small">ル㆓</hi>淮地<hi rend="small">ニ㆒</hi>者<hi rend="small">ヲ</hi>｜名<hi rend="small">ク㆓</hi>淮椒<hi rend="small">ト㆒</hi></hi></ab>
+<ab xml:id="c048L04" type="column" n="L04">蜀椒<hi rend="small">サンセウ</hi>一名<hi rend="small">ハ</hi>蕃椒又<hi rend="small">ハ</hi>名<hi rend="small">ク㆑</hi>巴椒<hi rend="small">ト</hi>味辛<hi rend="small">ク</hi>温有<hi rend="small">㆓</hi></ab>
+<ab xml:id="c048L05" type="column" n="L05">小毒<hi rend="small">㆒</hi>久<hi rend="small">ク</hi>服<hi rend="small">スレハ</hi>之頭<hi rend="small">ヘ</hi>不<hi rend="small">㆑</hi>白<hi rend="small">カラ</hi>輕<hi rend="small">シ㆑</hi>身<hi rend="small">ヲ</hi>益<hi rend="small">シ㆑</hi>壽<hi rend="small">ヲ</hi>開<hi rend="small">キ</hi></ab>
+<ab xml:id="c048L06" type="column" n="L06">腠理<hi rend="small">ヲ㆑</hi>通<hi rend="small">シ㆑</hi>血脉<hi rend="small">ヲ</hi>堅<hi rend="small">シ㆑</hi>齒髪<hi rend="small">ヲ</hi>耐<hi rend="small">フ㆑</hi>寒<hi rend="small">ニ</hi>可<hi rend="small">㆑</hi>作<hi rend="small">ス㆓</hi>膏</ab>
+<ab xml:id="c048L07" type="column" n="L07">藥<hi rend="small">ト㆒</hi>暑月<hi rend="small">ニ</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>乏<hi rend="small">シカラ㆑</hi>氣<hi rend="small">㆒</hi>閉<hi rend="small">ル㆑</hi>口<hi rend="small">ヲ</hi>者<hi rend="small">ハ</hi>殺<hi rend="small">ス</hi></ab>
+<pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/48"/>
+<ab xml:id="c049R01" type="column" n="R01">人<hi rend="small">ヲ㆑</hi>五月食<hi rend="small">ハ㆑</hi>椒<hi rend="small">ヲ</hi>損<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>傷<hi rend="small">ル㆑</hi>心<hi rend="small">ヲ</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi>多<hi rend="small">ク</hi>忘<hi rend="small">㆒</hi></ab>
+<ab xml:id="c049R02" type="column" n="R02">久<hi rend="small">ク</hi>食<hi rend="small">スレハ</hi>令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>失<hi rend="small">㆑</hi>明<hi rend="small">ヲ㆒</hi>傷<hi rend="small">㆓</hi>血脉<hi rend="small">ヲ㆒</hi>○千金方<hi rend="small">ニ</hi></ab>
+<ab xml:id="c049R03" type="column" n="R03">云黄帝<hi rend="small">ノ</hi>云十月<hi rend="small">ニ</hi>勿<hi rend="small">レ㆑</hi>食<hi rend="small">㆑</hi>椒<hi rend="small">ヲ</hi>損<hi rend="small">㆓</hi>人心<hi rend="small">ヲ㆒</hi>傷<hi rend="small">㆓</hi></ab>
+<ab xml:id="c049R04" type="column" n="R04">血脉<hi rend="small">ヲ㆒</hi>椒目<hi rend="small">サンセウノメ</hi>味苦<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>小腹脹</ab>
+<ab xml:id="c049R05" type="column" n="R05">滿<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス㆓</hi>小便<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c049R06" type="column" n="R06">番椒</ab>
+<ab xml:id="c049R07" type="column" n="R07">番椒<hi rend="small">タウカラシ</hi>味<hi rend="small">ヒ</hi>辛<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒主<hi rend="small">ル㆘</hi>消<hi rend="small">シ㆓</hi>宿食<hi rend="small">ヲ㆒</hi>解<hi rend="small">ク㆓</hi>結氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c049L01" type="column" n="L01">開<hi rend="small">㆓</hi>胃<hi rend="small">ノ</hi>口<hi rend="small">ヲ㆒</hi>辟<hi rend="small">㆓</hi>邪悪<hi rend="small">ヲ㆒</hi>殺<hi rend="small">㆓</hi>腥氣諸毒<hi rend="small">ヲ㆖</hi></ab>
+<ab xml:id="c049L02" type="column" n="L02">醋</ab>
+<ab xml:id="c049L03" type="column" n="L03">醋<hi rend="small">スハ</hi>味酸<hi rend="small">ク</hi>温無<hi rend="small">㆑</hi>毒消<hi rend="small">㆑</hi>癰腫<hi rend="small">ヲ</hi>散<hi rend="small">シ㆑</hi>水氣<hi rend="small">ヲ</hi>殺<hi rend="small">ス㆑</hi>邪</ab>
+<ab xml:id="c049L04" type="column" n="L04">毒<hi rend="small">ヲ</hi>大抵酸辛<hi rend="small">ハ</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>多<hi rend="small">ク</hi>食<hi rend="small">㆒</hi>積<hi rend="small">シテ</hi>久<hi rend="small">シケレハ</hi>成<hi rend="small">ス㆑</hi>病<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c049L05" type="column" n="L05">凡<hi rend="small">ソ</hi>氣痛而食<hi rend="small">ヘハ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ハ</hi>爲<hi rend="small">ル㆓</hi>大禍<hi rend="small">ト㆒</hi>也</ab>
+<ab xml:id="c049L06" type="column" n="L06">豆豉<hi rend="small">今<hi rend="small">ハ</hi>金焦<hi rend="small">ノ</hi>二山｜所<hi rend="small">㆑</hi>作<hi rend="small">ル</hi>者<hi rend="small">ノ</hi>佳<hi rend="small">ナリ</hi></hi></ab>
+<ab xml:id="c049L07" type="column" n="L07">豆豉<hi rend="small">カラナツトウ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>傷寒頭痛瘴氣</ab>
+<pb n="050" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/49"/>
+<ab xml:id="c050R01" type="column" n="R01">悪毒燥悶虚勞喘吸瘧疾骨蒸<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c050R02" type="column" n="R02">心中<hi rend="small">ノ</hi>懊惱<hi rend="small">ヲ㆒</hi>發<hi rend="small">ス㆑</hi>汗<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c050R03" type="column" n="R03">蜜</ab>
+<ab xml:id="c050R04" type="column" n="R04">蜜<hi rend="small">ミツハ</hi>味甘<hi rend="small">ク</hi>平微温無<hi rend="small">㆑</hi>毒主<hi rend="small">リ㆓</hi>心腹<hi rend="small">ノ</hi>邪氣<hi rend="small">ヲ㆒</hi>安<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c050R05" type="column" n="R05">五臟<hi rend="small">ヲ㆒</hi>益<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>補<hi rend="small">ヒ㆑</hi>中<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>痛<hi rend="small">ヲ</hi>解<hi rend="small">シ㆑</hi>毒<hi rend="small">ヲ</hi>除<hi rend="small">ク㆓</hi>衆疾<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c050R06" type="column" n="R06">和<hi rend="small">シ㆑</hi>百藥<hi rend="small">ニ</hi>養<hi rend="small">ヒ㆓</hi>脾氣<hi rend="small">ヲ㆒</hi>明<hi rend="small">ニシ㆓</hi>耳目<hi rend="small">ヲ㆒</hi>除<hi rend="small">ク㆓</hi>心煩飲</ab>
+<ab xml:id="c050R07" type="column" n="R07">食不下<hi rend="small">ヲ</hi>腸澼肌痛口瘡<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c050L01" type="column" n="L01">砂糖<hi rend="small">乾<hi rend="small">ク</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆓</hi>砂糖<hi rend="small">㆒</hi>稠<hi rend="small">コキ</hi>者<hi rend="small">ヲ</hi>爲｜毬糖<hi rend="small">㆒</hi>稀<hi rend="small">キ</hi>者<hi rend="small">ヲ</hi>爲<hi rend="small">㆓</hi>蔗糖<hi rend="small">ト㆒</hi></hi></ab>
+<ab xml:id="c050L02" type="column" n="L02">砂糖<hi rend="small">サタウハ</hi>味甘<hi rend="small">ク</hi>寒無<hi rend="small">㆑</hi>毒性冷利主<hi rend="small">リ㆓</hi>心肺大</ab>
+<ab xml:id="c050L03" type="column" n="L03">腸<hi rend="small">ノ</hi>熱<hi rend="small">ヲ㆒</hi>和<hi rend="small">シ㆑</hi>中<hi rend="small">ヲ</hi>助<hi rend="small">ケ㆑</hi>脾<hi rend="small">ヲ</hi>殺<hi rend="small">ス㆓</hi>蟲毒<hi rend="small">ヲ㆒</hi>同<hi rend="small">㆑</hi>筍食<hi rend="small">ヘハ</hi>筍</ab>
+<ab xml:id="c050L04" type="column" n="L04">不<hi rend="small">㆑</hi>化成<hi rend="small">㆑</hi>癥<hi rend="small">ニ</hi>丹溪<hi rend="small">カ</hi>云沙糖<hi rend="small">ハ</hi>甘<hi rend="small">シ</hi>属<hi rend="small">ス㆑</hi>土甘<hi rend="small">ハ</hi></ab>
+<ab xml:id="c050L05" type="column" n="L05">生<hi rend="small">ス㆑</hi>濕<hi rend="small">ヲ</hi>濕<hi rend="small">ハ</hi>生<hi rend="small">ス㆓</hi>胃中<hi rend="small">ノ</hi>之火<hi rend="small">ヲ㆒</hi>所以<hi rend="small">㆑</hi>損<hi rend="small">スル㆑</hi>齒<hi rend="small">ヲ</hi>也</ab>
+<ab xml:id="c050L06" type="column" n="L06">飴糖<hi rend="small">即<hi rend="small">チ</hi>今<hi rend="small">ノ</hi>餳糖<hi rend="small">ナリ</hi>古人有<hi rend="small">㆓</hi>｜寒食餳<hi rend="small">㆒</hi>見<hi rend="small">タリ㆓</hi>唐詩<hi rend="small">ノ</hi>中<hi rend="small">ニ㆒</hi></hi></ab>
+<ab xml:id="c050L07" type="column" n="L07">飴糖<hi rend="small">アメハ</hi>味甘<hi rend="small">ク</hi>温無<hi rend="small">シ㆑</hi>毒入<hi rend="small">ル㆓</hi>足太陰經<hi rend="small">ニ㆒</hi>有<hi rend="small">リ㆓</hi>紫</ab>
+<pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/50"/>
+<ab xml:id="c051R01" type="column" n="R01">色<hi rend="small">ニテ</hi>濕軟<hi rend="small">ナル</hi>者<hi rend="small">ノ㆒</hi>有<hi rend="small">㆓</hi>白色<hi rend="small">ニシ</hi>枯硬<hi rend="small">ナル</hi>者<hi rend="small">ノ㆒</hi>主<hi rend="small">ル㆘</hi>補<hi rend="small">ヒ</hi>虚</ab>
+<ab xml:id="c051R02" type="column" n="R02">乏<hi rend="small">ヲ㆒</hi>止<hi rend="small">メ㆓</hi>渇消<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi>悪血<hi rend="small">ヲ㆒</hi>潤<hi rend="small">㆑</hi>肺<hi rend="small">ヲ</hi>和<hi rend="small">スルヲ㆗</hi>脾胃<hi rend="small">ヲ㆖</hi>糯<hi rend="small">モチ</hi></ab>
+<ab xml:id="c051R03" type="column" n="R03">米<hi rend="small">コメ</hi>與<hi rend="small">ヲ㆓</hi>粟<hi rend="small">アハ</hi>米<hi rend="small">㆒</hi>作<hi rend="small">ル</hi>者<hi rend="small">ノ</hi>佳餘<hi rend="small">ハ</hi>不<hi rend="small">㆑</hi>堪<hi rend="small">ヘ㆑</hi>用<hi rend="small">ルニ</hi>多<hi rend="small">ク</hi>食<hi rend="small">ヘハ</hi></ab>
+<ab xml:id="c051R04" type="column" n="R04">發<hi rend="small">ス㆓</hi>脾風<hi rend="small">ヲ㆒</hi>丹溪<hi rend="small">カ</hi>云大<hi rend="small">ニ</hi>發<hi rend="small">ス㆓</hi>湿中<hi rend="small">ノ</hi>之熱<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c051R05" type="column" n="R05">茶</ab>
+<ab xml:id="c051R06" type="column" n="R06">茶晩<hi rend="small">ヲソク</hi>採<hi rend="small">トリテ</hi>而麤<hi rend="small">アラキ</hi>者<hi rend="small">ヲ</hi>曰<hi rend="small">㆑</hi>茗味甘<hi rend="small">ク</hi>苦微寒無</ab>
+<ab xml:id="c051R07" type="column" n="R07">毒<hi rend="small">㆑</hi>主<hi rend="small">リ㆓</hi>瘻瘡<hi rend="small">ヲ㆒</hi>利<hi rend="small">シ㆓</hi>小便<hi rend="small">ヲ㆒</hi>去<hi rend="small">リ㆓</hi>痰熱渇<hi rend="small">ヲ㆒</hi>令<hi rend="small">ム㆓</hi>人<hi rend="small">ヲシ</hi></ab>
+<ab xml:id="c051L01" type="column" n="L01">少<hi rend="small">カラ㆑</hi>睡<hi rend="small">リ㆒</hi>早<hi rend="small">ク</hi>採<hi rend="small">テ</hi>而細<hi rend="small">カナル</hi>者<hi rend="small">ヲ</hi>曰<hi rend="small">㆑</hi>茶<hi rend="small">ト</hi>主<hi rend="small">ル㆓</hi>下<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>消<hi rend="small">スルヲ</hi></ab>
+<ab xml:id="c051L02" type="column" n="L02">食<hi rend="small">ヲ㆑㆒</hi>大抵茶<hi rend="small">ハ</hi>能<hi rend="small">ク</hi>清<hi rend="small">シ㆑</hi>熱<hi rend="small">ヲ</hi>止<hi rend="small">メ㆑</hi>渇<hi rend="small">ヲ</hi>下<hi rend="small">シ㆑</hi>氣<hi rend="small">ヲ</hi>除<hi rend="small">キ㆑</hi>痰<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c051L03" type="column" n="L03">醒<hi rend="small">マシ㆑</hi>睡<hi rend="small">リヲ</hi>消<hi rend="small">シ㆑</hi>食<hi rend="small">ヲ</hi>解<hi rend="small">シ㆑</hi>膩<hi rend="small">ヲ</hi>清<hi rend="small">シ㆓</hi>頭目<hi rend="small">ヲ㆒</hi>利<hi rend="small">ス㆓</hi>小便<hi rend="small">ヲ㆒</hi>熱</ab>
+<ab xml:id="c051L04" type="column" n="L04">飲宜<hi rend="small">シ㆑</hi>人冷飲<hi rend="small">ハ</hi>成<hi rend="small">ル㆑</hi>積<hi rend="small">ト</hi>飲<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>太過<hi rend="small">スレハ</hi>去<hi rend="small">リ㆓</hi>人<hi rend="small">ノ</hi></ab>
+<ab xml:id="c051L05" type="column" n="L05">脂<hi rend="small">ヲ㆒</hi>令<hi rend="small">㆓</hi>人<hi rend="small">ヲシ</hi>瘦<hi rend="small">セ㆒</hi>○三元延壽書<hi rend="small">ニ</hi>云將<hi rend="small">テ㆑</hi>鹽</ab>
+<ab xml:id="c051L06" type="column" n="L06">點<hi rend="small">スルハ㆑</hi>茶<hi rend="small">ニ</hi>引<hi rend="small">㆑</hi>賊<hi rend="small">ヲ</hi>入<hi rend="small">ルヽ㆑</hi>家<hi rend="small">ニ</hi>恐<hi rend="small">ハク</hi>傷<hi rend="small">ントニアリ㆑</hi>腎<hi rend="small">ヲ</hi>也</ab>
+<ab xml:id="c051L07" type="column" n="L07">右五味<hi rend="small">ハ</hi>所<hi rend="small">ノ</hi>以<hi rend="small">テ</hi>調<hi rend="small">㆓</hi>和<hi rend="small">スル</hi>飲食<hi rend="small">ヲ㆒</hi>日々<hi rend="small">ニ</hi>用<hi rend="small">テ</hi>不<hi rend="small">ル</hi></ab>
+<pb n="052" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/51"/>
+<ab xml:id="c052R01" type="column" n="R01">可<hi rend="small">㆑</hi>無<hi rend="small">ニアル㆑</hi>者<hi rend="small">ナリ</hi>五味<hi rend="small">ハ</hi>益<hi rend="small">シ㆓</hi>五臟<hi rend="small">ヲ㆒</hi>過<hi rend="small">レハ</hi>則傷<hi rend="small">ヤフル</hi>焉</ab>
+<ab xml:id="c052R02" type="column" n="R02">如<hi rend="small">キ㆘</hi>甘<hi rend="small">キハヨロコンテ</hi>喜入<hi rend="small">ル㆑</hi>脾<hi rend="small">ニ</hi>過<hi rend="small">㆓</hi>食<hi rend="small">スレハ</hi>甘<hi rend="small">ヲ㆒</hi>則脾傷<hi rend="small">ル</hi>苦<hi rend="small">キハ</hi></ab>
+<ab xml:id="c052R03" type="column" n="R03">喜<hi rend="small">シテ</hi>入<hi rend="small">ル㆑</hi>心<hi rend="small">ニ</hi>過<hi rend="small">㆓</hi>食<hi rend="small">スレハ</hi>苦<hi rend="small">キヲ㆒</hi>則心傷<hi rend="small">ル</hi>鹹喜<hi rend="small">シテ</hi>入</ab>
+<ab xml:id="c052R04" type="column" n="R04">腎<hi rend="small">ニ㆑</hi>過<hi rend="small">㆓</hi>食<hi rend="small">スレハ</hi>鹹<hi rend="small">ヲ㆒</hi>則腎傷<hi rend="small">ル</hi>酸<hi rend="small">キハ</hi>喜<hi rend="small">テ</hi>入<hi rend="small">ル㆑</hi>肝<hi rend="small">ニ</hi>過<hi rend="small">㆓</hi></ab>
+<ab xml:id="c052R05" type="column" n="R05">食<hi rend="small">スレハ</hi>酸<hi rend="small">ヲ㆒</hi>則肝傷<hi rend="small">ル</hi>辛<hi rend="small">キハ</hi>喜<hi rend="small">テ</hi>入<hi rend="small">㆑</hi>肺過<hi rend="small">㆓</hi>食<hi rend="small">スレハ</hi>辛<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052R06" type="column" n="R06">則肺傷<hi rend="small">ルカ㆖</hi>非<hi rend="small">ヤ㆓</hi>五官<hi rend="small">ノ</hi>之傷<hi rend="small">ルヽ</hi>於<hi rend="small">ケル㆓</hi>五味<hi rend="small">ニ㆒</hi>乎</ab>
+<ab xml:id="c052R07" type="column" n="R07">况<hi rend="small">ヤ</hi>醬醋<hi rend="small">ノ</hi>之味<hi rend="small">ハ</hi>皆<hi rend="small">ナ</hi>人爲<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>尤能<hi rend="small">ク</hi>傷<hi rend="small">ル</hi></ab>
+<ab xml:id="c052L01" type="column" n="L01">人<hi rend="small">ヲ㆑</hi>故<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>厚味發<hi rend="small">スト㆑</hi>熱<hi rend="small">ヲ</hi>若<hi rend="small">シ</hi>縱<hi rend="small">マヽニシ㆓</hi>口腹<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c052L02" type="column" n="L02">欲<hi rend="small">ヲ㆒</hi>飲食無<hi rend="small">レハ㆑</hi>節未<hi rend="small">ス㆑</hi>有<hi rend="small">ラ㆘</hi>不<hi rend="small">ル㆔</hi>致<hi rend="small">㆓</hi>病<hi rend="small">ヲ㆒</hi>而夭<hi rend="small">セ㆓</hi></ab>
+<ab xml:id="c052L03" type="column" n="L03">其<hi rend="small">ノ</hi>天年<hi rend="small">ヲ㆒</hi>者<hi rend="small">ノ㆖</hi>矣故<hi rend="small">ニ</hi>飯糗茹草不害<hi rend="small">セ㆓</hi></ab>
+<ab xml:id="c052L04" type="column" n="L04">虞舜<hi rend="small">ヲ㆒</hi>悪酒菲食不<hi rend="small">㆑</hi>害<hi rend="small">㆓</hi>夏禹<hi rend="small">ヲ㆒</hi>蔬食</ab>
+<ab xml:id="c052L05" type="column" n="L05">菜羹不<hi rend="small">㆑</hi>害<hi rend="small">㆓</hi>孔子<hi rend="small">ヲ㆒</hi>聖人尚<hi rend="small">ヲ</hi>爾<hi rend="small">リ</hi>何<hi rend="small">ニ</hi>况<hi rend="small">ヤ</hi></ab>
+<ab xml:id="c052L06" type="column" n="L06">庸人<hi rend="small">ヲヤ</hi>所<hi rend="small">ノ</hi>以<hi rend="small">ハ</hi>賤<hi rend="small">ル㆑</hi>者務<hi rend="small">テ</hi>在<hi rend="small">リ㆑</hi>養<hi rend="small">フニ㆑</hi>心<hi rend="small">ヲ</hi>養<hi rend="small">フハ㆑</hi>心<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c052L07" type="column" n="L07">莫<hi rend="small">シ㆑</hi>善<hi rend="small">キハ㆓</hi>於寡<hi rend="small">キヨリ㆒</hi>欲夫<hi rend="small">レ</hi>飲食<hi rend="small">ハ</hi>爲<hi rend="small">メ㆓</hi>口腹<hi rend="small">ノ</hi>之</ab>
+<pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/52"/>
+<ab xml:id="c053R01" type="column" n="R01">欲<hi rend="small">ノ㆒</hi>不<hi rend="small">シ㆑</hi>可<hi rend="small">㆑</hi>絶<hi rend="small">ス</hi>而可<hi rend="small">シ㆑</hi>寡<hi rend="small">カル</hi>也賢者<hi rend="small">ノ</hi>宜<hi rend="small">ク㆑</hi>自</ab>
+<ab xml:id="c053R02" type="column" n="R02">得<hi rend="small">ス㆒</hi>焉</ab>
+<ab xml:id="c053R03" type="column" n="R03">延寶三年乙卯仲秋下浣日新鐫</ab>
+<ab xml:id="c053R04" type="column" n="R04">文政七年甲申初春上浣日再刻</ab>
+<ab xml:id="c053L01" type="column" n="L01">再刻跋</ab>
+<ab xml:id="c053L02" type="column" n="L02">此冊也元政上人講習之</ab>
+<ab xml:id="c053L03" type="column" n="L03">暇<unclear>蒐</unclear>輯簡抜於本草諸</ab>
+<ab xml:id="c053L04" type="column" n="L04">書錄梓爲一小冊而所撰</ab>
+<ab xml:id="c053L05" type="column" n="L05">皆清素之物言省而具烏</ab>
+<ab xml:id="c053L06" type="column" n="L06">蓋欲使吾黨參考飲之能</ab>
+<pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/53"/>
+<ab xml:id="c054R01" type="column" n="R01">否也鳴呼上人之親切慈愛</ab>
+<ab xml:id="c054R02" type="column" n="R02">豈可不爲佛哉京師<unclear>吉</unclear><unclear>祥</unclear></ab>
+<ab xml:id="c054R03" type="column" n="R03">村正平<unclear>樂</unclear>寺嘗藏其板</ab>
+<ab xml:id="c054R04" type="column" n="R04">天明中罹池魚之災今</ab>
+<ab xml:id="c054R05" type="column" n="R05">茲予與日現日<unclear>牟</unclear>上人共議</ab>
+<ab xml:id="c054R06" type="column" n="R06">再刻之以繼上人之遺志</ab>
+<ab xml:id="c054L01" type="column" n="L01">及刻成書其由以附於卷</ab>
+<ab xml:id="c054L02" type="column" n="L02">尾云　文政六年癸未小春</ab>
+<ab xml:id="c054L03" type="column" n="L03">平安釋日<unclear>扇</unclear>英書</ab>
+<pb n="055" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/54"/>
+<ab xml:id="c055R01" type="column" n="R01">艸山瑞光寺藏板</ab>
+<ab xml:id="c055L01" type="column" n="L01">御用御書物所</ab>
+<ab xml:id="c055L02" type="column" n="L02">京東洞院三條上ル町</ab>
+<ab xml:id="c055L03" type="column" n="L03">村上勘兵衛</ab>
+<pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/55"/>
+<pb n="057" facs="https://kokusho.nijl.ac.jp/biblio/300055148/canvas/56"/></div></body></text></TEI>

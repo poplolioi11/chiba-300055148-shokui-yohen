@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《食醫要編》（館目《食醫要論》，元政，文政七年刊，千葉大學附屬圖書館亥鼻分館，國書 300055148） / Shokui yōhen (Shokui yōron) — Food and Medicine in Edo Japan, 1824",
+  "doi": "10.5281/zenodo.25423228",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "飲食史",
+    "Food history",
+    "食療",
+    "Dietary therapy",
+    "飲食養生",
+    "Dietetics",
+    "本草學",
+    "Materia medica",
+    "東亞醫學",
+    "East Asian medicine",
+    "江戶時代",
+    "Edo period",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "食物名稱",
+    "Food terminology",
+    "日語史",
+    "History of Japanese",
+    "古籍轉錄",
+    "Historical transcription",
+    "數位人文",
+    "Digital humanities",
+    "食醫要編",
+    "Shokui yōhen",
+    "食醫要論",
+    "Shokui yōron"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055148-shokui-yohen",
+  "license": "CC-BY-4.0"
+}
